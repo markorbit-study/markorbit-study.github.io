@@ -1202,7 +1202,435 @@ print(BinarySearch(Data, 0, len(Data) - 1, 7))</pre><p><b>Watch out:</b> Use // 
         Console.WriteLine(BinarySearch(Data, 0, Data.Length - 1, 644))
         Console.WriteLine(BinarySearch(Data, 0, Data.Length - 1, 7))
     End Sub
-End Module</pre></details><h3>6. Classes, private attributes, getters, inheritance</h3><p>Two underscores make an attribute private.</p><pre>class EventItem:
+End Module</pre></details><h3>Classes from zero (start here before section 6)</h3><p>Never seen a class before? Good. Read this slowly, one step at a time, and <b>type each program yourself</b> and run it. Pick Python <b>or</b> Visual Basic.</p><h4>The idea</h4><p>Imagine an animal shelter with 100 pets. Each pet has a name and an age. Without classes you would need separate arrays and have to keep them in step. A <b>class</b> lets you design <b>one form</b> called Pet, then fill in that form once for every pet.</p><div style="overflow-x:auto"><table><tr><th>Word</th><th>Plain meaning</th><th>Pet example</th></tr><tr><td>class</td><td>the blank form / design</td><td>Pet</td></tr><tr><td>object (instance)</td><td>one filled-in form</td><td>Milo, aged 3</td></tr><tr><td>attribute</td><td>a fact stored in the object</td><td>Name, Age</td></tr><tr><td>method</td><td>something the object can do</td><td>GetName, Feed</td></tr><tr><td>constructor</td><td>the code that fills in the form when the object is made</td><td>sets Name and Age</td></tr></table></div><figure><svg viewBox="0 0 600 210" role="img" aria-label="One class (the design), two objects made from it, each with its own values"><rect x="205" y="10" width="190" height="34" rx="6" fill="#2f4b73"/><text x="300.0" y="32.0" text-anchor="middle" font-size="15" fill="#fff">class Pet</text><rect x="205" y="46" width="190" height="30" rx="6" fill="#e8e0d0"/><text x="300.0" y="66.0" text-anchor="middle" font-size="15" fill="#222">Name, Age</text><rect x="205" y="78" width="190" height="30" rx="6" fill="#e8e0d0"/><text x="300.0" y="98.0" text-anchor="middle" font-size="15" fill="#222">GetName(), GetAge()</text><line x1="240" y1="110" x2="150" y2="145" stroke="#555" stroke-width="2.5"/><polygon points="150,145 160,146 157,138" fill="#555"/><line x1="360" y1="110" x2="450" y2="145" stroke="#555" stroke-width="2.5"/><polygon points="450,145 443,138 440,146" fill="#555"/><rect x="60" y="148" width="180" height="30" rx="6" fill="#3f7f83"/><text x="150.0" y="168.0" text-anchor="middle" font-size="15" fill="#fff">object Pet1</text><rect x="60" y="178" width="180" height="28" rx="6" fill="#e8e0d0"/><text x="150.0" y="197.0" text-anchor="middle" font-size="15" fill="#222">Milo, 3</text><rect x="360" y="148" width="180" height="30" rx="6" fill="#3f7f83"/><text x="450.0" y="168.0" text-anchor="middle" font-size="15" fill="#fff">object Pet2</text><rect x="360" y="178" width="180" height="28" rx="6" fill="#e8e0d0"/><text x="450.0" y="197.0" text-anchor="middle" font-size="15" fill="#222">Luna, 5</text></svg><figcaption>One class (the design), two objects made from it, each with its own values</figcaption></figure><h4>Step 1 and 2: the class, the constructor and your first objects</h4><pre>class Pet:
+    # __Name : STRING
+    # __Age : INTEGER
+    def __init__(self, pName, pAge):
+        self.__Name = pName
+        self.__Age = pAge
+
+    def GetName(self):
+        return self.__Name
+
+    def GetAge(self):
+        return self.__Age
+
+Pet1 = Pet(&quot;Milo&quot;, 3)
+Pet2 = Pet(&quot;Luna&quot;, 5)
+print(Pet1.GetName(), Pet1.GetAge())
+print(Pet2.GetName(), Pet2.GetAge())
+</pre><details class="q4"><summary><b>Show the Visual Basic version</b></summary><pre>Imports System
+
+Module Program
+    Class Pet
+        Private Name As String
+        Private Age As Integer
+
+        Public Sub New(pName As String, pAge As Integer)
+            Name = pName
+            Age = pAge
+        End Sub
+
+        Public Function GetName() As String
+            Return Name
+        End Function
+
+        Public Function GetAge() As Integer
+            Return Age
+        End Function
+    End Class
+
+    Sub Main()
+        Dim Pet1 As New Pet(&quot;Milo&quot;, 3)
+        Dim Pet2 As New Pet(&quot;Luna&quot;, 5)
+        Console.WriteLine(Pet1.GetName() &amp; &quot; &quot; &amp; Pet1.GetAge())
+        Console.WriteLine(Pet2.GetName() &amp; &quot; &quot; &amp; Pet2.GetAge())
+    End Sub
+End Module
+</pre></details><p><b>Output:</b></p><pre>Milo 3
+Luna 5
+</pre><div style="overflow-x:auto"><table><tr><th>Line (Python)</th><th>What it means</th></tr><tr><td>class Pet:</td><td>start designing the form</td></tr><tr><td>def __init__(self, pName, pAge):</td><td>the constructor: runs by itself when you write Pet("Milo", 3)</td></tr><tr><td>self</td><td>"this particular object". Every method has it first. You never pass it yourself</td></tr><tr><td>self.__Name = pName</td><td>copy the parameter into the object. The two underscores make it <b>private</b></td></tr><tr><td>def GetName(self): return ...</td><td>a <b>get method</b>: hands the value back</td></tr><tr><td>Pet1 = Pet("Milo", 3)</td><td>make an object and keep it in a variable</td></tr><tr><td># __Name : STRING</td><td>attribute declaration written as a comment. Paper 4 asks Python users for this</td></tr></table></div><div style="overflow-x:auto"><table><tr><th>Line (VB)</th><th>What it means</th></tr><tr><td>Class Pet ... End Class</td><td>start and end of the design</td></tr><tr><td>Private Name As String</td><td>declare an attribute, hidden from outside</td></tr><tr><td>Public Sub New(...)</td><td>the constructor</td></tr><tr><td>Public Function GetName() As String</td><td>a get method: a Function because it returns a value</td></tr><tr><td>Dim Pet1 As New Pet("Milo", 3)</td><td>make an object</td></tr></table></div><p><b>Why private?</b> Code outside the class cannot change the value by accident. It has to ask through your methods, so your methods can check the change first. This is <b>encapsulation</b>.</p><p>In Python, <b>print(Pet1.__Name)</b> from outside the class gives an error. Use <b>Pet1.GetName()</b>.</p><h4>Step 3: methods that change things</h4><p>A <b>set method</b> simply stores a new value. Exam methods often do more: they <b>check</b>, change the value only if allowed, and <b>return True or False</b>.</p><pre>class Pet:
+    # __Name : STRING
+    # __Energy : INTEGER (0 to 100)
+    def __init__(self, pName):
+        self.__Name = pName
+        self.__Energy = 50          # every new pet starts at 50
+
+    def GetEnergy(self):
+        return self.__Energy
+
+    def Feed(self, Amount):
+        if Amount &lt; 1 or self.__Energy + Amount &gt; 100:
+            return False            # refused, nothing changes
+        self.__Energy = self.__Energy + Amount
+        return True
+
+MyPet = Pet(&quot;Milo&quot;)
+print(MyPet.Feed(30), MyPet.GetEnergy())
+print(MyPet.Feed(40), MyPet.GetEnergy())
+</pre><details class="q4"><summary><b>Show the Visual Basic version</b></summary><pre>Imports System
+
+Module Program
+    Class Pet
+        Private Name As String
+        Private Energy As Integer
+
+        Public Sub New(pName As String)
+            Name = pName
+            Energy = 50             &#x27; every new pet starts at 50
+        End Sub
+
+        Public Function GetEnergy() As Integer
+            Return Energy
+        End Function
+
+        Public Function Feed(Amount As Integer) As Boolean
+            If Amount &lt; 1 Or Energy + Amount &gt; 100 Then
+                Return False        &#x27; refused, nothing changes
+            End If
+            Energy = Energy + Amount
+            Return True
+        End Function
+    End Class
+
+    Sub Main()
+        Dim MyPet As New Pet(&quot;Milo&quot;)
+        Dim Done As Boolean = MyPet.Feed(30)
+        Console.WriteLine(Done &amp; &quot; &quot; &amp; MyPet.GetEnergy())
+        Done = MyPet.Feed(40)
+        Console.WriteLine(Done &amp; &quot; &quot; &amp; MyPet.GetEnergy())
+    End Sub
+End Module
+</pre></details><p><b>Output:</b></p><pre>True 80
+False 80
+</pre><p>The second Feed asks for 80 + 40 = 120, which is over 100, so it returns False and Energy stays 80.</p><h4>Step 4: one object that holds other objects</h4><p>A Shelter <b>has</b> pets. It keeps an array of Pet objects and a counter saying how many spaces are used. This is <b>containment</b>.</p><figure><svg viewBox="0 0 600 140" role="img" aria-label="Count is both the number of pets and the index of the next free space"><rect x="190" y="8" width="220" height="34" rx="6" fill="#2f4b73"/><text x="300.0" y="30.0" text-anchor="middle" font-size="15" fill="#fff">Shelter object (Count = 2)</text><rect x="120" y="70" width="115" height="50" rx="6" fill="#3f7f83"/><text x="177.5" y="100.0" text-anchor="middle" font-size="15" fill="#fff">0: Milo</text><rect x="245" y="70" width="115" height="50" rx="6" fill="#3f7f83"/><text x="302.5" y="100.0" text-anchor="middle" font-size="15" fill="#fff">1: Luna</text><rect x="370" y="70" width="115" height="50" rx="6" fill="#e8e0d0"/><text x="427.5" y="100.0" text-anchor="middle" font-size="15" fill="#222">2: empty</text><line x1="300" y1="42" x2="300" y2="68" stroke="#555" stroke-width="2.5"/><polygon points="300,68 304,59 296,59" fill="#555"/></svg><figcaption>Count is both the number of pets and the index of the next free space</figcaption></figure><pre>class Pet:
+    # __Name : STRING
+    # __Age : INTEGER
+    def __init__(self, pName, pAge):
+        self.__Name = pName
+        self.__Age = pAge
+
+    def GetName(self):
+        return self.__Name
+
+    def GetAge(self):
+        return self.__Age
+
+class Shelter:
+    # __Pets : ARRAY[0:2] OF Pet
+    # __Count : INTEGER
+    def __init__(self):
+        self.__Pets = [None] * 3
+        self.__Count = 0
+
+    def AddPet(self, NewPet):
+        if self.__Count == 3:
+            return False
+        self.__Pets[self.__Count] = NewPet
+        self.__Count = self.__Count + 1
+        return True
+
+    def ListPets(self):
+        if self.__Count == 0:
+            return &quot;No pets&quot;
+        Line = &quot;&quot;
+        for i in range(self.__Count):
+            Line = Line + self.__Pets[i].GetName() + &quot; (&quot; + str(self.__Pets[i].GetAge()) + &quot;) &quot;
+        return Line
+
+Home = Shelter()
+print(Home.ListPets())
+for Name, Age in [(&quot;Milo&quot;, 3), (&quot;Luna&quot;, 5), (&quot;Coco&quot;, 1), (&quot;Max&quot;, 7)]:
+    if not Home.AddPet(Pet(Name, Age)):
+        print(&quot;No space for&quot;, Name)
+print(Home.ListPets())
+</pre><details class="q4"><summary><b>Show the Visual Basic version</b></summary><pre>Imports System
+
+Module Program
+    Class Pet
+        Private Name As String
+        Private Age As Integer
+
+        Public Sub New(pName As String, pAge As Integer)
+            Name = pName
+            Age = pAge
+        End Sub
+
+        Public Function GetName() As String
+            Return Name
+        End Function
+
+        Public Function GetAge() As Integer
+            Return Age
+        End Function
+    End Class
+
+    Class Shelter
+        Private Pets(2) As Pet      &#x27; 3 spaces: 0, 1, 2
+        Private Count As Integer
+
+        Public Sub New()
+            Count = 0
+        End Sub
+
+        Public Function AddPet(NewPet As Pet) As Boolean
+            If Count = 3 Then
+                Return False
+            End If
+            Pets(Count) = NewPet
+            Count = Count + 1
+            Return True
+        End Function
+
+        Public Function ListPets() As String
+            If Count = 0 Then
+                Return &quot;No pets&quot;
+            End If
+            Dim Line As String = &quot;&quot;
+            For i = 0 To Count - 1
+                Line = Line &amp; Pets(i).GetName() &amp; &quot; (&quot; &amp; Pets(i).GetAge() &amp; &quot;) &quot;
+            Next
+            Return Line
+        End Function
+    End Class
+
+    Sub Main()
+        Dim Home As New Shelter()
+        Console.WriteLine(Home.ListPets())
+        Dim Names() As String = {&quot;Milo&quot;, &quot;Luna&quot;, &quot;Coco&quot;, &quot;Max&quot;}
+        Dim Ages() As Integer = {3, 5, 1, 7}
+        For i = 0 To 3
+            If Not Home.AddPet(New Pet(Names(i), Ages(i))) Then
+                Console.WriteLine(&quot;No space for &quot; &amp; Names(i))
+            End If
+        Next
+        Console.WriteLine(Home.ListPets())
+    End Sub
+End Module
+</pre></details><p><b>Output:</b></p><pre>No pets
+No space for Max
+Milo (3) Luna (5) Coco (1) 
+</pre><ol><li><b>Is it full?</b> Check first and return False.</li><li>Store the object at position Count.</li><li>Add 1 to Count.</li><li>Return True.</li><li>To list them, loop only over the <b>used</b> spaces and call each pet’s <b>get methods</b>.</li></ol><h4>Step 5: inheritance and polymorphism</h4><p>A Dog <b>is a</b> Pet. It gets everything Pet has, and adds or changes a little. Pet is the <b>parent</b> (superclass), Dog is the <b>child</b> (subclass).</p><pre>class Pet:
+    # __Name : STRING
+    def __init__(self, pName):
+        self.__Name = pName
+
+    def GetName(self):
+        return self.__Name
+
+    def Speak(self):
+        return &quot;...&quot;
+
+class Dog(Pet):                      # Dog inherits from Pet
+    # __Trick : STRING
+    def __init__(self, pName, pTrick):
+        super().__init__(pName)      # parent sets the name
+        self.__Trick = pTrick
+
+    def Speak(self):                 # overrides Pet.Speak
+        return &quot;Woof, I can &quot; + self.__Trick
+
+class Cat(Pet):
+    def __init__(self, pName):
+        super().__init__(pName)
+
+    def Speak(self):
+        return &quot;Meow&quot;
+
+Animals = [Dog(&quot;Rex&quot;, &quot;sit&quot;), Cat(&quot;Luna&quot;), Pet(&quot;Bubbles&quot;)]
+for A in Animals:
+    print(A.GetName() + &quot;: &quot; + A.Speak())
+</pre><details class="q4"><summary><b>Show the Visual Basic version</b></summary><pre>Imports System
+
+Module Program
+    Class Pet
+        Private Name As String
+
+        Public Sub New(pName As String)
+            Name = pName
+        End Sub
+
+        Public Function GetName() As String
+            Return Name
+        End Function
+
+        Public Overridable Function Speak() As String
+            Return &quot;...&quot;
+        End Function
+    End Class
+
+    Class Dog
+        Inherits Pet                 &#x27; Dog inherits from Pet
+        Private Trick As String
+
+        Public Sub New(pName As String, pTrick As String)
+            MyBase.New(pName)        &#x27; parent sets the name
+            Trick = pTrick
+        End Sub
+
+        Public Overrides Function Speak() As String
+            Return &quot;Woof, I can &quot; &amp; Trick
+        End Function
+    End Class
+
+    Class Cat
+        Inherits Pet
+
+        Public Sub New(pName As String)
+            MyBase.New(pName)
+        End Sub
+
+        Public Overrides Function Speak() As String
+            Return &quot;Meow&quot;
+        End Function
+    End Class
+
+    Sub Main()
+        Dim Animals() As Pet = {New Dog(&quot;Rex&quot;, &quot;sit&quot;), New Cat(&quot;Luna&quot;), New Pet(&quot;Bubbles&quot;)}
+        For Each A In Animals
+            Console.WriteLine(A.GetName() &amp; &quot;: &quot; &amp; A.Speak())
+        Next
+    End Sub
+End Module
+</pre></details><p><b>Output:</b></p><pre>Rex: Woof, I can sit
+Luna: Meow
+Bubbles: ...
+</pre><div style="overflow-x:auto"><table><tr><th>Job</th><th>Python</th><th>Visual Basic</th></tr><tr><td>say who the parent is</td><td>class Dog(Pet):</td><td>Inherits Pet</td></tr><tr><td>run the parent constructor</td><td>super().__init__(pName)</td><td>MyBase.New(pName)</td></tr><tr><td>allow a method to be replaced</td><td>nothing needed</td><td>Overridable (parent)</td></tr><tr><td>replace it</td><td>write the same method name</td><td>Overrides (child)</td></tr></table></div><p><b>Polymorphism:</b> the loop calls Speak() on every object, and each one answers in its own way. A child cannot reach the parent’s private Name directly, so it uses <b>GetName()</b>.</p><h4>Step 6: making objects from a text file</h4><p>Pets.txt has one pet per line: <b>Milo,3</b>. Read a line, split it at the comma, convert the number, make an object, add it to the array.</p><pre>class Pet:
+    # __Name : STRING
+    # __Age : INTEGER
+    def __init__(self, pName, pAge):
+        self.__Name = pName
+        self.__Age = pAge
+
+    def GetName(self):
+        return self.__Name
+
+    def GetAge(self):
+        return self.__Age
+
+def ReadPets():
+    Pets = []
+    try:
+        File = open(&quot;Pets.txt&quot;, &quot;r&quot;)
+        for Line in File:
+            Fields = Line.strip().split(&quot;,&quot;)
+            Pets.append(Pet(Fields[0], int(Fields[1])))
+        File.close()
+    except IOError:
+        print(&quot;File not found&quot;)
+    return Pets
+
+def Oldest(Pets):
+    Best = Pets[0]
+    for P in Pets:
+        if P.GetAge() &gt; Best.GetAge():
+            Best = P
+    return Best
+
+open(&quot;Pets.txt&quot;, &quot;w&quot;).write(&quot;Milo,3\nLuna,5\nCoco,1\n&quot;)   # makes a test file
+AllPets = ReadPets()
+if len(AllPets) &gt; 0:
+    print(&quot;Oldest:&quot;, Oldest(AllPets).GetName())
+</pre><details class="q4"><summary><b>Show the Visual Basic version</b></summary><pre>Imports System
+Imports System.IO
+Imports System.Collections.Generic
+
+Module Program
+    Class Pet
+        Private Name As String
+        Private Age As Integer
+
+        Public Sub New(pName As String, pAge As Integer)
+            Name = pName
+            Age = pAge
+        End Sub
+
+        Public Function GetName() As String
+            Return Name
+        End Function
+
+        Public Function GetAge() As Integer
+            Return Age
+        End Function
+    End Class
+
+    Function ReadPets() As List(Of Pet)
+        Dim Pets As New List(Of Pet)
+        Try
+            Dim Reader As New StreamReader(&quot;Pets.txt&quot;)
+            While Not Reader.EndOfStream
+                Dim Fields() As String = Reader.ReadLine().Split(&quot;,&quot;c)
+                Pets.Add(New Pet(Fields(0), CInt(Fields(1))))
+            End While
+            Reader.Close()
+        Catch ex As IOException
+            Console.WriteLine(&quot;File not found&quot;)
+        End Try
+        Return Pets
+    End Function
+
+    Function Oldest(Pets As List(Of Pet)) As Pet
+        Dim Best As Pet = Pets(0)
+        For Each P In Pets
+            If P.GetAge() &gt; Best.GetAge() Then
+                Best = P
+            End If
+        Next
+        Return Best
+    End Function
+
+    Sub Main()
+        File.WriteAllText(&quot;Pets.txt&quot;, &quot;Milo,3&quot; &amp; vbLf &amp; &quot;Luna,5&quot; &amp; vbLf &amp; &quot;Coco,1&quot; &amp; vbLf)
+        Dim AllPets = ReadPets()
+        If AllPets.Count &gt; 0 Then
+            Console.WriteLine(&quot;Oldest: &quot; &amp; Oldest(AllPets).GetName())
+        End If
+    End Sub
+End Module
+</pre></details><p><b>Output:</b></p><pre>Oldest: Luna
+</pre><h4>How to read an exam class table</h4><p>Paper 4 gives the class as a table. Turn each row into code:</p><div style="overflow-x:auto"><table><tr><th>The table says</th><th>You write</th></tr><tr><td>Name : String</td><td>a private attribute</td></tr><tr><td>Constructor()</td><td>__init__ / Sub New. Take only the parameters the question names; set the others to the values it gives</td></tr><tr><td>GetName()</td><td>a method with <b>no</b> parameters that returns Name</td></tr><tr><td>SetAge(NewAge)</td><td>a method with one parameter that stores it</td></tr><tr><td>Move(Direction, Mins)</td><td>a method with two parameters that does the calculation</td></tr></table></div><h4>Where the marks are for the class itself</h4><div style="overflow-x:auto"><table><tr><th>Mark for</th><th>Check</th></tr><tr><td>class header (and end in VB)</td><td>exact name from the question</td></tr><tr><td>private attributes with data types</td><td>all of them, comments in Python</td></tr><tr><td>constructor header</td><td>correct number of parameters</td></tr><tr><td>inside the constructor</td><td>every attribute given a value</td></tr><tr><td>get method</td><td>no parameter, returns the right attribute</td></tr></table></div><div class="q4"><p><b>Common mistakes</b></p><ul><li>Forgetting self in front of an attribute: Name = pName makes a throwaway variable</li><li>Writing _init_ with one underscore each side: it needs two</li><li>Changing the spelling of names given in the question</li><li>Printing inside a get method instead of returning</li><li>Calling a method without brackets: Pet1.GetName</li><li>In VB, writing Dim Pets(3) for 3 items: it makes 4</li></ul></div><h3>Try it yourself</h3><div class="q4"><p><b>Task (9 marks):</b> Write a class Book with private attributes Title (string) and Pages (integer), a constructor, GetTitle(), and IsLong() which returns True if there are more than 300 pages. Make one book and output its title if it is long.</p><details><summary>Show a solution</summary><pre>class Book:
+    # __Title : STRING
+    # __Pages : INTEGER
+    def __init__(self, pTitle, pPages):
+        self.__Title = pTitle
+        self.__Pages = pPages
+
+    def GetTitle(self):
+        return self.__Title
+
+    def IsLong(self):
+        return self.__Pages &gt; 300
+
+B = Book(&quot;Dune&quot;, 412)
+if B.IsLong():
+    print(B.GetTitle(), &quot;is long&quot;)</pre><details class="q4"><summary><b>Show the Visual Basic version</b></summary><pre>Imports System
+
+Module Program
+    Class Book
+        Private Title As String
+        Private Pages As Integer
+
+        Public Sub New(pTitle As String, pPages As Integer)
+            Title = pTitle
+            Pages = pPages
+        End Sub
+
+        Public Function GetTitle() As String
+            Return Title
+        End Function
+
+        Public Function IsLong() As Boolean
+            Return Pages &gt; 300
+        End Function
+    End Class
+
+    Sub Main()
+        Dim B As New Book(&quot;Dune&quot;, 412)
+        If B.IsLong() Then
+            Console.WriteLine(B.GetTitle() &amp; &quot; is long&quot;)
+        End If
+    End Sub
+End Module</pre></details><ul><li>class header and private attributes <b>(2)</b></li><li>constructor header, parameters stored <b>(2)</b></li><li>GetTitle returns the title <b>(2)</b></li><li>IsLong returns a Boolean using the attribute <b>(1)</b></li><li>creates an object and calls the methods <b>(2)</b></li></ul></details></div><details class="quiz" data-q="[[&quot;A class is&quot;, &quot;a design for objects&quot;, &quot;one object&quot;, &quot;a method&quot;], [&quot;The constructor runs&quot;, &quot;when an object is created&quot;, &quot;when the program ends&quot;, &quot;only when you print&quot;], [&quot;In Python, a private attribute starts with&quot;, &quot;__&quot;, &quot;#&quot;, &quot;$&quot;], [&quot;A get method should&quot;, &quot;return the value&quot;, &quot;print the value&quot;, &quot;change the value&quot;], [&quot;Inside a child constructor in VB you call&quot;, &quot;MyBase.New()&quot;, &quot;super().New()&quot;, &quot;Parent()&quot;], [&quot;Same method name, different behaviour&quot;, &quot;polymorphism&quot;, &quot;containment&quot;, &quot;encapsulation&quot;]]"><summary>Finished reading? Take the Classes quiz</summary></details><h3>6. Classes, private attributes, getters, inheritance</h3><p>Two underscores make an attribute private.</p><pre>class EventItem:
     def __init__(self, Name, Type, Difficulty):
         self.__Name = Name
         self.__Type = Type
