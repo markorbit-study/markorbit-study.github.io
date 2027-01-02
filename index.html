@@ -207,16 +207,40 @@ body{margin:0;background:#e9e6df}[hidden]{display:none!important}
 #v-search{max-width:720px;margin:0 auto;padding:18px;font:16px/1.5 system-ui,sans-serif;color:#222}#v-search select{padding:8px;margin:0 6px 8px 0;max-width:100%;font:15px system-ui,sans-serif}#v-search .hit{display:block;width:100%;text-align:left;background:#fff;color:#222;border:1px solid #cbbfae;border-radius:10px;padding:10px 12px;margin:8px 0;font:inherit;cursor:pointer}#v-search .hit small,#v-search .hit b,#v-search .hit span{display:block}#v-search .hit small{color:#666}#v-search .hit span{color:#444;font-size:14px}.found{background:#ffe9a8}</style><style>.viz .vrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.viz .vrow label{display:inline-flex;grid-template-columns:none;gap:6px;margin:0}.viz .vrow input{width:auto;max-width:190px;padding:6px;font:15px monospace}.viz button{padding:7px 14px;border:1px solid var(--a);border-radius:18px;background:#fff;color:var(--a);font:600 14px system-ui,sans-serif;cursor:pointer}
 .viz .cells{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0;min-height:42px}.viz .cells span{min-width:38px;padding:8px 6px;text-align:center;border:2px solid var(--a);border-radius:8px;font:700 16px system-ui,sans-serif}.viz .cells .hi{background:#ffd66b}.viz .cells .off{opacity:.3}.viz .regs span{min-width:56px}.viz .regs small,.viz .regs strong{display:block}
 .viz .track2{position:relative;height:52px;border-bottom:4px solid #888;margin:10px 0}.viz .blk{position:absolute;left:0;bottom:0;width:54px;height:40px;line-height:40px;text-align:center;background:var(--a);color:#fff;border-radius:6px;font:700 13px system-ui,sans-serif}</style><style>#v-trust{max-width:720px;margin:0 auto;padding:18px;font:16px/1.6 system-ui,sans-serif;color:#222}#v-trust a{color:#2f4b73}#v-trust summary{cursor:pointer;font-weight:700;padding:8px 0}#v-trust ul{list-style:none;padding-left:4px}#v-trust li{padding:3px 0}
-.report{text-align:center;font:14px system-ui,sans-serif;margin:8px 0}.report a{color:#555}.orig{display:inline-block;font:600 12px system-ui,sans-serif;background:#eee8da;color:#555;border-radius:10px;padding:2px 9px;margin-bottom:4px}.trustlink{text-align:center;font:600 15px system-ui,sans-serif}</style></head><body>
-<nav id="site"><a href="#home">Home</a><a href="#cs">CS notes</a><a href="#maths">Maths</a><a href="#phy">Physics</a><a href="#tests">Mock tests</a><a href="#ai">Ask AI</a><a href="#dash">My progress</a><div class="sform"><input id="sbox" type="search" placeholder="Search notes" aria-label="Search notes"><button id="sbtn" type="button">Search</button></div></nav>
+.report{text-align:center;font:14px system-ui,sans-serif;margin:8px 0}.report a{color:#555}.orig{display:inline-block;font:600 12px system-ui,sans-serif;background:#eee8da;color:#555;border-radius:10px;padding:2px 9px;margin-bottom:4px}.trustlink{text-align:center;font:600 15px system-ui,sans-serif}</style><style>#v-review{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#v-review a{color:#2f4b73}#v-review .due{font-weight:700;font-size:20px}#v-review select{max-width:100%;font-size:16px;padding:6px}
+#v-review .card{background:#fff;border-radius:12px;padding:16px;margin:10px 0;overflow-x:auto}#v-review .card svg{max-width:100%;height:auto}#v-review .left{float:right;color:#666;margin:0;font-size:14px}#v-review .ask{font-weight:700}
+#v-review .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 12px;font-size:16px;border:1px solid #bbb;border-radius:8px;background:#fff;color:#222}#v-review .opt.right{background:#dcefdc;border-color:#3d7a3d}#v-review .opt.wrong{background:#f6dcdc;border-color:#a33}#v-review .grades button{margin:4px}</style><style>#v-mistakes{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#v-mistakes a{color:#2f4b73}#v-mistakes .due{font-weight:700;font-size:20px}#v-mistakes select{max-width:100%;font-size:16px;padding:6px}
+#v-mistakes .card{background:#fff;border-radius:12px;padding:14px;margin:12px 0;overflow-x:auto}#v-mistakes .card svg{max-width:100%;height:auto}#v-mistakes .meta{font-size:14px;color:#666;margin:0}#v-mistakes textarea{width:100%;min-height:90px;font:inherit;box-sizing:border-box}#v-mistakes summary{cursor:pointer;font-weight:600}#v-mistakes .card button{margin:4px}
+#v-mistakes .opt{display:block;width:100%;text-align:left;padding:10px 12px;font-size:16px;border:1px solid #bbb;border-radius:8px;background:#fff;color:#222}#v-mistakes .opt.right{background:#dcefdc;border-color:#3d7a3d}#v-mistakes .opt.wrong{background:#f6dcdc;border-color:#a33}.mkbtn{font-size:14px}</style><style>#v-ready{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#v-ready a{color:#2f4b73}#v-ready .due{font-weight:700;font-size:22px}
+#v-ready .tabs button{font:600 15px system-ui,sans-serif;padding:8px 14px;margin:0 6px 8px 0;border:2px solid #2f4b73;border-radius:20px;background:#fff;color:#2f4b73}#v-ready .tabs button.on{background:#2f4b73;color:#fff}
+#v-ready fieldset{border:1px solid #bbb;border-radius:10px}#v-ready label{display:inline-block;margin-right:14px}#v-ready .meter{margin:12px 0}#v-ready .bar{height:12px;background:#ddd6c6;border-radius:8px;overflow:hidden}#v-ready .bar div{height:100%;background:#3d7a5a}#v-ready small{color:#555}
+#v-ready table{width:100%;border-collapse:collapse;background:#fff}#v-ready td,#v-ready th{border:1px solid #ccc;padding:6px;text-align:left;font-size:15px}</style><style>#v-practice{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#v-practice a{color:#2f4b73}#v-practice .due{font-weight:700}
+#practicebox>label{display:block;font-weight:600;margin:8px 0}#practicebox>label select{display:block;width:100%;font-size:16px;padding:8px;border-radius:8px}
+#v-practice .card{background:#fff;border-radius:12px;padding:14px;margin:12px 0;overflow-x:auto}#v-practice .card svg{max-width:100%;height:auto}#v-practice .meta{font-size:14px;color:#666;margin:0}#v-practice .ask{font-weight:700}#v-practice textarea{width:100%;min-height:90px;font:inherit;box-sizing:border-box}
+#v-practice .opt{display:block;padding:8px 10px;margin:6px 0;border:1px solid #bbb;border-radius:8px}#v-practice .opt.right{background:#dcefdc;border-color:#3d7a3d}#v-practice .opt.wrong{background:#f6dcdc;border-color:#a33}#v-practice select{font-size:16px}
+#v-practice .timer{position:sticky;top:0;background:#222;color:#fff;border-radius:8px;padding:6px 12px;font-weight:700;z-index:5}#v-practice .timer:empty{display:none}</style><style>.bm{margin:-4px 0 10px;font-family:system-ui,sans-serif;text-align:right}.bm button{font:13px system-ui,sans-serif!important;background:none!important;border:0!important;box-shadow:none!important;color:#6a6a6a!important;text-decoration:underline;padding:6px 8px!important;margin:0!important;cursor:pointer}.bm button.on{color:#8a5a00!important;font-weight:700!important}.bm textarea,.newcol input{width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:8px}.bm textarea{min-height:80px;text-align:left}
+.mynote{background:#fff4c2;border-left:4px solid #c9a227;border-radius:6px;padding:8px 10px;text-align:left;white-space:pre-wrap;font:15px/1.5 system-ui,sans-serif}mark[data-id]{background:#ffe97a;cursor:pointer;color:inherit}
+.hlbtn{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:50;font:700 16px system-ui,sans-serif;padding:12px 22px;border-radius:24px;border:0;background:#222;color:#fff}.hlbtn[hidden]{display:none}
+#v-saved{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#v-saved .card{background:#fff;border-radius:12px;padding:12px;margin:12px 0}#v-saved .meta{font-size:13px;color:#666;margin:2px 0}#v-saved select{font-size:16px;padding:6px;max-width:100%;margin:4px}#v-saved button{margin:4px}</style><style>@media screen{html.dark{filter:invert(.92) hue-rotate(180deg);background:#f4f1ea;color-scheme:light}html.dark img,html.dark video{filter:invert(1) hue-rotate(180deg)}}
+@media screen{html.dark #site{background:#e4eaf6!important}html.dark #site a,html.dark #site .themebtn{color:#1f2c44!important}html.dark #site a.on,html.dark #site a.active,html.dark #site a[aria-current]{background:#1f2c44!important;color:#fff!important}}
+.themebtn{font:600 14px system-ui,sans-serif;border:1px solid currentColor;background:transparent;color:inherit;border-radius:18px;padding:6px 12px;margin:2px;cursor:pointer}</style>
+<script>(function(){var t=null;try{t=localStorage.getItem("markorbit-theme")}catch(e){}if(t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.classList.add("dark")})()</script>
+<style>#v-feedback{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#feedbackbox label{display:block;font-weight:600;margin:10px 0}#feedbackbox select,#feedbackbox textarea{display:block;width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:8px;border-radius:8px}#feedbackbox textarea{min-height:120px}#feedbackbox .privacy{font-size:15px;color:#555;margin-top:24px}#feedbackbox input[type=checkbox]{margin-right:6px}</style></head><body>
+<nav id="site"><a href="#home">Home</a><a href="#cs">CS notes</a><a href="#maths">Maths</a><a href="#phy">Physics</a><a href="#tests">Mock tests</a><a href="#ai">Ask AI</a><a href="#practice">Practice</a><a href="#review">Review</a><a href="#mistakes">Mistakes</a><a href="#saved">Saved</a><a href="#dash">My progress</a><div class="sform"><input id="sbox" type="search" placeholder="Search notes" aria-label="Search notes"><button id="sbtn" type="button">Search</button></div></nav>
 <div class="view" id="v-search" hidden><h2>Search</h2><select id="fsub" aria-label="Subject"></select><select id="fpap" aria-label="Paper"></select><select id="ftop" aria-label="Topic"></select><div id="sresults" aria-live="polite"></div></div>
 <div class="view" id="v-trust" hidden><h2>About and accuracy</h2>
 <p>Markorbit is an independent student project. It is not made or approved by Cambridge. The notes can contain mistakes, so check anything important against the syllabus and mark schemes.</p>
 <h3>Practice questions and past papers</h3><ul><li><b>Practice questions, quizzes and mock tests here are original.</b> They are not Cambridge past-paper questions. Some mock papers are AI-written, and say so on their page.</li><li>“What past papers ask” summarises what real papers have tested. Codes such as s24/12 point to a paper: May/June 2024, paper 12.</li><li>Get real past papers and mark schemes from your school or Cambridge.</li></ul>
 <h3>Syllabus coverage</h3><p>A tick means the topic has notes on this site. It does not mean every sentence has been checked by a teacher.</p><div id="checklist"></div>
 <h3>Found a mistake?</h3><p><a id="generalreport" href="#trust">Report it</a>, or use the link at the bottom of any topic. Say which topic, what is wrong and where the correct version comes from.</p>
-<h3>Changelog</h3><ul><li><b>2 January 2027:</b> progress dashboard, search, mock test navigation and topic results, step-through visuals, this page.</li><li><b>2 January 2027:</b> classes explained from the beginning in CS Paper 4.</li><li><b>1 January 2027:</b> much more detail on Paper 3 integration.</li><li><b>31 December 2026:</b> site first published.</li></ul></div>
-<div class="view" id="v-dash" hidden><h2>My progress</h2><p>Saved only in this browser on this device. Nothing is sent anywhere.</p><div id="dashbody"></div></div>
+<h3>Changelog</h3><ul><li><b>2 January 2027:</b> feedback page and explanation ratings.</li><li><b>2 January 2027:</b> dark mode.</li><li><b>2 January 2027:</b> bookmarks, highlights, notes and collections.</li><li><b>2 January 2027:</b> practice by paper, difficulty and time limit.</li><li><b>2 January 2027:</b> exam readiness breakdown.</li><li><b>2 January 2027:</b> mistake notebook.</li><li><b>2 January 2027:</b> spaced repetition review cards.</li><li><b>2 January 2027:</b> progress dashboard, search, mock test navigation and topic results, step-through visuals, this page.</li><li><b>2 January 2027:</b> classes explained from the beginning in CS Paper 4.</li><li><b>1 January 2027:</b> much more detail on Paper 3 integration.</li><li><b>31 December 2026:</b> site first published.</li></ul></div>
+<div class="view" id="v-review" hidden><h2>Review</h2><p>Topics you have studied come back as cards. Rate each one and the site picks when to show it again: hard cards return sooner, easy ones later.</p><div id="reviewbox"></div></div>
+<div class="view" id="v-mistakes" hidden><h2>Mistake notebook</h2><p>Questions you got wrong, sorted by topic. Try them again until they are fixed. Saved on this device only.</p><div id="mistakebox"></div></div>
+<div class="view" id="v-ready" hidden><h2>Exam readiness</h2><p>A breakdown of your preparation, based on what you have done on this device.</p><div id="readybox"></div></div>
+<div class="view" id="v-practice" hidden><h2>Practise by paper</h2><p>Choose exactly what to practise. Questions are the original ones from this site.</p><div id="practicebox"></div></div>
+<div class="view" id="v-saved" hidden><h2>Saved</h2><p>Your bookmarks, highlights and notes. Group them into collections for revision. Saved on this device only.</p><div id="savedbox"></div></div>
+<div class="view" id="v-feedback" hidden><h2>Feedback</h2><p>Suggest a topic, report a wrong explanation or ask for more questions.</p><div id="feedbackbox"></div></div>
+<div class="view" id="v-dash" hidden><h2>My progress</h2><p>Your progress is saved only in this browser on this device.</p><div id="dashbody"></div></div>
 
 <div class="view" id="v-home" hidden>
 
@@ -4484,7 +4508,7 @@ $("ask").onclick=async()=>{
 
 })();
 (()=>{
-  const titles={home:"Markorbit",cs:"Computer Science 9618",maths:"Maths 9709",phy:"Physics 9702",mock:"CS 9618 Mock Test",tests:"Mock tests",ai:"Ask AI",dash:"My progress",search:"Search",trust:"About and accuracy"};
+  const titles={home:"Markorbit",cs:"Computer Science 9618",maths:"Maths 9709",phy:"Physics 9702",mock:"CS 9618 Mock Test",tests:"Mock tests",ai:"Ask AI",dash:"My progress",search:"Search",trust:"About and accuracy",review:"Review",mistakes:"Mistake notebook",ready:"Exam readiness",practice:"Practise by paper",saved:"Saved",feedback:"Feedback"};
   let last="";
   function route(){
     const h=location.hash.slice(1), v=/^t\d+$/.test(h)?"cs":/^m\d+$/.test(h)?"maths":/^p\d+$/.test(h)?"phy":(titles[h]?h:"home");
@@ -4715,7 +4739,7 @@ document.querySelectorAll("section.ch").forEach(sec=>{
   b.onclick=()=>{load();if(data.done[h.id])delete data.done[h.id];else{data.done[h.id]=1;studied();}save();paint();};
   sec.appendChild(b);
 });
-function paint(){document.querySelectorAll(".donebtn").forEach(b=>{const d=!!data.done[b.dataset.u];b.textContent=d?"✓ Done (tap to undo)":"Mark this topic as done";b.classList.toggle("on",d);});}
+function paint(){document.querySelectorAll(".donebtn[data-u]").forEach(b=>{const d=!!data.done[b.dataset.u];b.textContent=d?"✓ Done (tap to undo)":"Mark this topic as done";b.classList.toggle("on",d);});}
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function link(id,extra){const p=el("li"),a=el("a",units[id].name);a.href="#"+id;const s=SUBJECTS.find(x=>x[0]===id[0]);p.append(el("span",s[1].split(" ")[0]==="Computer"?"CS":s[1].split(" ")[0],"tag"),a);if(extra)p.append(el("span"," "+extra));return p;}
 function bar(label,done,total,colour){const w=el("div",undefined,"pbar"),pc=total?Math.round(100*done/total):0;w.append(el("p",label+": "+pc+"% ("+done+" of "+total+" topics)"));const t=el("div",undefined,"track"),f=el("div");f.style.width=pc+"%";f.style.background=colour;t.append(f);w.append(t);return w;}
@@ -4734,7 +4758,7 @@ function dash(){
   box.append(el("h3","Topics"));
   SUBJECTS.forEach(([k,name])=>{const m=ids.filter(i=>i[0]===k).sort((a,b)=>+a.slice(1)-+b.slice(1));
     [["left to do",m.filter(i=>!data.done[i])],["completed",m.filter(i=>data.done[i])]].forEach(([word,l])=>{const d=el("details");d.append(el("summary",name+": "+l.length+" "+word));list(d,l,"None.");box.append(d);});});
-  const r=el("button","Reset my progress","donebtn");r.type="button";r.onclick=()=>{if(confirm("Delete all saved progress on this device?")){data={done:{},recent:[],quiz:{},days:[]};save();paint();dash();}};box.append(r);
+  const r=el("button","Reset my progress","donebtn");r.type="button";r.onclick=()=>{if(confirm("Delete all saved progress on this device?")){data={done:{},recent:[],quiz:{},days:[]};try{localStorage.removeItem("markorbit-review-v1");localStorage.removeItem("markorbit-mistakes-v1");localStorage.removeItem("markorbit-papers-v1");}catch(e){}save();paint();dash();}};box.append(r);
 }
 function visit(){const h=location.hash.slice(1);load();if(units[h]){data.recent=[h,...data.recent.filter(i=>i!==h)].slice(0,6);studied();save();}paint();if(h==="dash")dash();}
 document.addEventListener("click",e=>{
@@ -4780,6 +4804,7 @@ function label(part,i){
 }
 const answered=p=>!!p.querySelector("input[type=radio]:checked")||[...p.querySelectorAll("textarea")].some(t=>t.value.trim());
 function view(){return ["v-tests","v-mock"].map(id=>document.getElementById(id)).find(v=>v&&!v.hidden);}
+window.mkTopic=topic;
 let autoDone=new WeakSet();
 function tick(){
   const v=view(),parts=v?[...v.querySelectorAll("#x-paper .part, #paper .part")]:[];
@@ -4808,10 +4833,11 @@ function results(v,parts){
   Object.entries(t).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).forEach(([u,[g,m]])=>{const r=el("tr");r.append(el("td",u?unitName(u):"Other"),el("td",g+" / "+m));const c=el("td");
     if(g/m<0.7&&u){const a=el("a","Revise this");a.href="#"+u;c.append(a);}else c.textContent=g/m<0.7?"Revise":"Good";r.append(c);tb.append(r);});
   box.append(tb);
-  const s=el("button","Save to My progress","donebtn");s.type="button";
-  s.onclick=()=>{try{const K="markorbit-progress-v1",d=Object.assign({done:{},recent:[],quiz:{},days:[]},JSON.parse(localStorage.getItem(K)||"{}"));Object.entries(t).forEach(([u,a])=>{if(u)d.quiz[u+":mock-"+current[v.id]]=a;});localStorage.setItem(K,JSON.stringify(d));s.textContent="Saved";}catch(e){s.textContent="Could not save in this browser";}};
-  box.append(s);
-  if(current[v.id]&&!box.dataset.n)box.append(el("p","Finished ticking? Press Save so weak topics show in My progress."));
+  if(current[v.id]&&parts.some(answered)){
+    try{const K="markorbit-progress-v1",d=Object.assign({done:{},recent:[],quiz:{},days:[]},JSON.parse(localStorage.getItem(K)||"{}"));Object.entries(t).forEach(([u,a])=>{if(u)d.quiz[u+":mock-"+current[v.id]]=a;});
+      const today=new Date().toLocaleDateString("en-CA");if(!d.days.includes(today))d.days.push(today);localStorage.setItem(K,JSON.stringify(d));
+      box.append(el("p","Saved to My progress. It updates as you tick mark points."));}catch(e){box.append(el("p","This browser is blocking storage, so the score is not saved."));}
+  }
 }
 setInterval(tick,1000);addEventListener("hashchange",()=>{grid.hidden=true;setTimeout(tick,100);});
 })();
@@ -4897,7 +4923,7 @@ document.querySelectorAll("section.ch").forEach(sec=>{
   const u={id:h2.id,name:h2.textContent.trim()};units.push(u);
   let cur={u,head:u.name,el:h2,text:""};index.push(cur);
   const walk=node=>{for(const c of node.children){
-    if(c===h2||c.matches(".quiz,.donebtn,.report,script,style"))continue;
+    if(c===h2||c.matches(".quiz,.donebtn,.mkbtn,.bm,.report,script,style"))continue;
     if(/^H[34]$/.test(c.tagName)){cur={u,head:c.textContent.trim(),el:c,text:""};index.push(cur);}
     else if(c.querySelector("h3,h4"))walk(c);else cur.text+=" "+c.textContent;}};
   walk(sec);
@@ -4927,6 +4953,7 @@ function run(){
     hits.push([score,x]);
   });
   hits.sort((a,b)=>b[0]-a[0]);
+  clearTimeout(run.t);if(!hits.length&&q.length>2)run.t=setTimeout(()=>window.mkTrack&&window.mkTrack("no-result/"+q.slice(0,40)),1500);
   say(hits.length?hits.length+(hits.length===1?" result":" results")+(hits.length>30?", showing the best 30":""):"Nothing found. Try fewer words or remove a filter.");
   hits.slice(0,30).forEach(([,x])=>{
     const b=document.createElement("button");b.type="button";b.className="hit";
@@ -4945,14 +4972,10 @@ $("sbtn").onclick=()=>{location.hash="search";run();};
 </script>
 <script>
 (()=>{
-/* Paste a Google Form link here to receive reports from people without a GitHub account */
-const REPORT_FORM="";
-const ISSUES="https://github.com/markorbit-study/markorbit-study.github.io/issues/new";
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const ext=(href,text)=>{const a=el("a",text);a.href=href;a.target="_blank";a.rel="noopener";return a;};
-const report=topic=>REPORT_FORM||ISSUES+"?title="+encodeURIComponent("Correction: "+topic)+"&body="+encodeURIComponent("Topic: "+topic+"\nWhat is wrong:\n\nWhat it should say (and where that comes from):\n");
 const units=[...document.querySelectorAll("section.ch")].map(s=>[s,s.querySelector("h2[id]")]).filter(([,h])=>h&&/^[tmp]\d+$/.test(h.id));
-units.forEach(([sec,h])=>{const p=el("p",undefined,"report"),a=el("a","About and accuracy");a.href="#trust";p.append(ext(report(h.textContent.trim()),"Report a mistake in this topic"),document.createTextNode(" · "),a);sec.append(p);});
+units.forEach(([sec,h])=>{const p=el("p",undefined,"report"),r=el("a","Report a mistake in this topic"),a=el("a","About and accuracy");r.href="#feedback";r.onclick=e=>{e.preventDefault();window.mkFeedback("Wrong explanation",h.id);};a.href="#trust";p.append(r,document.createTextNode(" · "),a);sec.append(p);});
 document.querySelectorAll(".q4").forEach(q=>{const b=q.querySelector(":scope > p > b");if(b&&/mark question|^Task/.test(b.textContent))q.prepend(el("span","Original practice question, not from a past paper","orig"));});
 
 const box=document.getElementById("checklist");if(!box)return;
@@ -4967,7 +4990,542 @@ const range=(k,a,b)=>Array.from({length:b-a+1},(_,i)=>k+(a+i));
   groups.forEach(([g,ids])=>{d.append(el("h4",g));const u=el("ul");ids.filter(i=>document.getElementById(i)).forEach(i=>{const li=el("li"),a=el("a",name(i));a.href="#"+i;li.append(el("span","✓ "),a);u.append(li);});d.append(u);});
   if(missing)d.append(el("p",missing));box.append(d);
 });
-const g=document.getElementById("generalreport");if(g){g.href=report("General");g.target="_blank";g.rel="noopener";}
+const g=document.getElementById("generalreport");if(g){g.href="#feedback";g.onclick=e=>{e.preventDefault();window.mkFeedback("Wrong explanation");};}
+})();
+</script>
+<script>
+(()=>{
+const KEY="markorbit-review-v1",PKEY="markorbit-progress-v1",NEW_PER_DAY=10,SESSION=20;
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const btn=(text,fn,cls)=>{const b=el("button",text,cls||"donebtn");b.type="button";b.onclick=fn;return b;};
+const day=n=>{const d=new Date();d.setDate(d.getDate()+(n||0));return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+const hash=s=>{let h=5381;for(const c of s)h=(h*33+c.charCodeAt(0))>>>0;return h.toString(36);};
+let canSave=true;
+const read=(k,d)=>{try{return Object.assign(d,JSON.parse(localStorage.getItem(k))||{});}catch(e){canSave=false;return d;}};
+let state=read(KEY,{cards:{},added:{},day:"",fresh:0});
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){canSave=false;}};
+
+/* build the cards from the quizzes and exam questions already on the site */
+const units={},cards={};
+document.querySelectorAll("section.ch").forEach(sec=>{
+  const h=sec.querySelector("h2[id]");if(!h||!/^[tmp]\d+$/.test(h.id))return;
+  const u=h.id,list=[];units[u]={title:h.textContent.trim(),list};
+  const add=(text,card)=>{const id=u+":"+hash(text);if(cards[id])return;card.id=id;card.unit=u;cards[id]=card;list.push(card);};
+  sec.querySelectorAll("details.quiz[data-q]").forEach(q=>{try{JSON.parse(q.dataset.q).forEach(([ask,right,...wrong])=>add(ask,{ask,right,wrong}));}catch(e){}});
+  sec.querySelectorAll("details:not(.quiz)").forEach(d=>{
+    const box=d.closest(".q4"),sum=d.querySelector(":scope > summary");if(!sum)return;
+    let front;
+    if(box)front=[...box.children].filter(c=>c!==d&&!c.matches("details,.orig"));
+    else if(/\[\d+\]/.test(sum.textContent))front=[sum];
+    if(!front||!front.length)return;
+    add(front.map(c=>c.textContent).join(" "),{front,back:[...d.children].filter(c=>c!==sum)});
+  });
+});
+
+const studied=()=>{const p=read(PKEY,{done:{},quiz:{}});return [...new Set([...Object.keys(p.done),...Object.keys(p.quiz).map(k=>k.split(":")[0]),...Object.keys(state.added)])].filter(u=>units[u]);};
+function queue(){
+  if(state.day!==day()){state.day=day();state.fresh=0;}
+  const due=[],fresh=[];
+  studied().forEach(u=>units[u].list.forEach(c=>{const s=state.cards[c.id];if(!s)fresh.push(c);else if(s.due<=day())due.push(c);}));
+  due.sort((a,b)=>state.cards[a.id].due.localeCompare(state.cards[b.id].due));
+  /* take new cards from each studied topic in turn */
+  const by={},mixed=[];fresh.forEach(c=>(by[c.unit]=by[c.unit]||[]).push(c));
+  for(let i=0;mixed.length<fresh.length;i++)Object.values(by).forEach(l=>{if(l[i])mixed.push(l[i]);});
+  return due.concat(mixed.slice(0,Math.max(0,NEW_PER_DAY-state.fresh)));
+}
+const GRADES=[["Again",()=>0],["Hard",iv=>iv?Math.round(iv*1.2)||1:1],["Good",iv=>iv?Math.max(3,Math.round(iv*2.5)):3],["Easy",iv=>iv?Math.max(7,Math.round(iv*4)):7]];
+const when=n=>n===0?"today":n===1?"1 day":n+" days";
+
+const box=document.getElementById("reviewbox");if(!box)return;
+let session=null,done=0;
+function overview(){
+  session=null;box.textContent="";
+  const q=queue(),s=studied();
+  if(!canSave)box.append(el("p","This browser is blocking storage, so your review schedule will not be saved."));
+  box.append(el("p",q.length?q.length+" card"+(q.length>1?"s":"")+" to review today.":s.length?"Nothing due today. Come back tomorrow.":"No cards yet. Mark a topic as done, take its quiz, or add a topic below.","due"));
+  if(q.length)box.append(btn("Start review",()=>{session=queue().slice(0,SESSION);done=0;show();}));
+  const later=Object.entries(state.cards).filter(([id,c])=>cards[id]&&c.due>day());
+  if(later.length){const next=later.map(([,c])=>c.due).sort()[0];box.append(el("p",later.length+" card"+(later.length>1?"s are":" is")+" scheduled for later. Next: "+next+"."));}
+  const label=el("label","Add a topic: "),sel=el("select");sel.append(new Option("choose…",""));
+  [["t","CS"],["m","Maths"],["p","Physics"]].forEach(([k,name])=>{const g=el("optgroup");g.label=name;Object.keys(units).filter(u=>u[0]===k&&!s.includes(u)&&units[u].list.length).sort((a,b)=>a.slice(1)-b.slice(1)).forEach(u=>g.append(new Option(units[u].title,u)));sel.append(g);});
+  sel.onchange=()=>{if(sel.value){state.added[sel.value]=1;save();overview();badge();}};label.append(sel);box.append(label);
+  if(s.length){box.append(el("h3","Topics in your review"));const ul=el("ul");s.forEach(u=>{const li=el("li"),a=el("a",units[u].title);a.href="#"+u;const seen=units[u].list.filter(c=>state.cards[c.id]).length;li.append(a,document.createTextNode(": "+seen+" of "+units[u].list.length+" cards started"));ul.append(li);});box.append(ul);}
+}
+const copy=nodes=>{const d=el("div");nodes.forEach(n=>{const c=n.tagName==="SUMMARY"?el("p",n.textContent):n.cloneNode(true);c.removeAttribute("id");c.querySelectorAll("[id]").forEach(x=>{if(!x.closest("svg"))x.removeAttribute("id");});d.append(c);});return d;};
+function show(){
+  box.textContent="";
+  if(!session.length){box.append(el("p","Session finished: "+done+" card"+(done===1?"":"s")+" reviewed.","due"),btn("Back to review",overview));badge();return;}
+  const c=session[0],card=el("div",undefined,"card"),a=el("a",units[c.unit].title);a.href="#"+c.unit;
+  card.append(el("p",session.length+" left","left"),a);
+  const rate=()=>{const s=state.cards[c.id],iv=s?s.iv:0,row=el("div",undefined,"grades");row.append(el("p","How hard was it?"));
+    GRADES.forEach(([name,next])=>{const n=Math.min(90,next(iv));row.append(btn(name+" ("+when(n)+")",()=>{
+      if(name==="Again"&&!c.ask&&window.mkMistake){const q=copy(c.front),a=copy(c.back);a.querySelectorAll(".mkbtn").forEach(x=>x.remove());window.mkMistake({unit:c.unit,q:q.innerHTML,mine:"",answer:a.innerHTML,from:"Review card"});}
+      if(!state.cards[c.id])state.fresh++;state.cards[c.id]={iv:n,due:day(n)};save();session.shift();if(n===0)session.push(c);else done++;show();}));});
+    card.append(row);};
+  if(c.ask){
+    card.append(el("p",c.ask,"ask"));
+    const opts=[c.right,...c.wrong].map(o=>[Math.random(),o]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]),wrap=el("div",undefined,"opts");
+    opts.forEach(o=>wrap.append(btn(o,e=>{[...wrap.children].forEach(b=>{b.disabled=true;if(b.textContent===c.right)b.classList.add("right");});if(o!==c.right){e.currentTarget.classList.add("wrong");if(window.mkMistake)window.mkMistake({unit:c.unit,q:el("p",c.ask).outerHTML,mine:o,right:c.right,options:[c.right,...c.wrong],from:"Review card"});}rate();},"opt")));
+    card.append(wrap);
+  }else{
+    card.append(copy(c.front));
+    const reveal=btn("Show answer",()=>{reveal.remove();const back=copy(c.back);back.querySelectorAll(".mkbtn").forEach(x=>x.remove());card.append(back);rate();});card.append(reveal);
+  }
+  box.append(card,btn("Stop for now",()=>{overview();badge();}));
+}
+const note=el("p",undefined,"trustlink"),link=el("a");link.href="#review";note.append(link);
+const home=document.getElementById("v-home");if(home)home.prepend(note);
+function badge(){const n=queue().length;note.hidden=!n;link.textContent=n+" card"+(n>1?"s":"")+" to review today";}
+window.addEventListener("hashchange",()=>{state=read(KEY,{cards:{},added:{},day:"",fresh:0});badge();if(location.hash==="#review")overview();});
+badge();overview();
+window.mkBank=units;window.mkCopy=copy;
+window.reviewCounts=()=>({cards:Object.keys(cards).length,empty:Object.values(units).filter(u=>!u.list.length).length});
+})();
+</script>
+<script>
+(()=>{
+const KEY="markorbit-mistakes-v1";
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const btn=(text,fn,cls)=>{const b=el("button",text,cls||"donebtn");b.type="button";b.onclick=fn;return b;};
+const hash=s=>{let h=5381;for(const c of s)h=(h*33+c.charCodeAt(0))>>>0;return h.toString(36);};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{};}catch(e){return {};}};
+const store=d=>{try{localStorage.setItem(KEY,JSON.stringify(d));return true;}catch(e){return false;}};
+/* a question or answer copied off the page, without the controls */
+const clean=nodes=>{const d=el("div");nodes.forEach(n=>d.append(n.cloneNode(true)));d.querySelectorAll("button,textarea,input,label,.fb,.ms,.orig,.mkbtn,script").forEach(x=>x.remove());d.querySelectorAll("[id]").forEach(x=>{if(!x.closest("svg"))x.removeAttribute("id");});return d;};
+const unitName=u=>{const h=u&&document.getElementById(u);return h?h.textContent.trim():"Other";};
+
+function add(m){
+  if(window.mkTrack&&m.unit)window.mkTrack("wrong/"+m.unit,unitName(m.unit));
+  const d=load(),id=(m.unit||"x")+":"+hash(clean([Object.assign(el("div"),{innerHTML:m.q})]).textContent.replace(/^\s*\d+\.\s*/,""));
+  const old=d[id];d[id]=Object.assign({},m,{times:old?old.times+1:1,date:new Date().toLocaleDateString("en-CA"),fixed:false});
+  return store(d);
+}
+window.mkMistake=add;
+const html=t=>el("p",t).outerHTML;
+
+/* 1. topic quizzes */
+document.addEventListener("click",e=>{
+  const b=e.target.closest&&e.target.closest(".quiz button");if(!b||!b.textContent.startsWith("✗ "))return;
+  const quiz=b.closest(".quiz"),row=b.parentElement,h=quiz.closest("section.ch").querySelector("h2[id]");
+  const ask=row.previousElementSibling.textContent.replace(/^\d+\.\s*/,""),item=JSON.parse(quiz.dataset.q).find(x=>x[0]===ask);if(!item)return;
+  add({unit:h.id,q:html(ask),mine:b.textContent.slice(2),right:item[1],options:item.slice(1),from:"Topic quiz"});
+});
+
+/* 2. mock tests: multiple choice is saved by itself, written parts by a button */
+const saveBtn=make=>{const b=btn("Save to mistake notebook",()=>{b.textContent=add(make())?"Saved to mistake notebook":"Could not save in this browser";},"donebtn mkbtn");return b;};
+function scan(){
+  document.querySelectorAll("#x-paper .part, #paper .part").forEach(part=>{
+    const view=part.closest(".view");if(view.hidden)return;
+    const unit=window.mkTopic?window.mkTopic(view.id,part):"";
+    const radios=[...part.querySelectorAll("input[type=radio]")];
+    if(radios.length){
+      const right=part.querySelector(".opt.right input");if(!right||part.dataset.mk)return;part.dataset.mk=1;
+      const picked=radios.find(r=>r.checked),why=part.querySelector(".fb");
+      const m=()=>({unit,q:clean([part.firstElementChild]).innerHTML.replace(/<b>\d+\.<\/b>\s*/,""),mine:picked?picked.value:"(no answer)",right:right.value,options:[right.value,...radios.map(r=>r.value).filter(v=>v!==right.value)],why:why?why.textContent:"",from:"Mock test"});
+      if(picked&&picked!==right)add(m());else if(!picked)part.append(saveBtn(m));
+    }else{
+      const ms=part.querySelector(".ms");if(!ms||part.dataset.mk)return;part.dataset.mk=1;
+      part.append(saveBtn(()=>{
+        let head=part.previousElementSibling;while(head&&!/^H[23]$/.test(head.tagName))head=head.previousElementSibling;
+        const mine=part.querySelector("textarea").value.trim(),answer=el("div"),ul=el("ul");
+        ms.querySelectorAll("label").forEach(l=>ul.append(el("li",l.textContent.trim())));answer.append(ul);
+        [...ms.children].filter(c=>c.tagName==="DIV").forEach(c=>answer.append(c.cloneNode(true)));
+        const q=el("div");if(head)q.append(el("p",head.textContent));q.append(clean([...part.children].filter(c=>c.tagName!=="TEXTAREA")));
+        return {unit,q:q.innerHTML,mine:mine||"(no answer)",answer:answer.innerHTML,from:"Mock test"};
+      }));
+    }
+  });
+}
+setInterval(scan,1000);
+
+/* 3. practice questions inside the notes */
+document.querySelectorAll("section.ch").forEach(sec=>{
+  const h=sec.querySelector("h2[id]");if(!h||!/^[tmp]\d+$/.test(h.id))return;
+  sec.querySelectorAll("details:not(.quiz)").forEach(d=>{
+    const box=d.closest(".q4"),sum=d.querySelector(":scope > summary");
+    if(!sum||!(box||/\[\d+\]/.test(sum.textContent)))return;
+    d.append(saveBtn(()=>{
+      const front=box?clean([...box.children].filter(c=>c!==d&&c.tagName!=="DETAILS")):el("div");if(!box)front.append(el("p",sum.textContent));
+      return {unit:h.id,q:front.innerHTML,mine:"",answer:clean([...d.children].filter(c=>c!==sum)).innerHTML,from:"Practice question"};
+    }));
+  });
+});
+
+/* the notebook page */
+const out=document.getElementById("mistakebox");if(!out)return;
+let topic="",showFixed=false;
+const block=(cls,inner)=>{const d=el("div",undefined,cls);d.innerHTML=inner;return d;};
+function askAI(m){
+  const subject={t:"Computer Science 9618",m:"Mathematics 9709",p:"Physics 9702"}[(m.unit||"")[0]];
+  const sel=document.getElementById("sub"),box=document.getElementById("q");if(subject&&sel)sel.value=subject;
+  const text=h=>block("",h).textContent.trim();
+  box.value="I got this question wrong. Explain the correct answer in simple English and what I misunderstood.\n\nQuestion: "+text(m.q)+"\n"+(m.mine?"My answer: "+m.mine+"\n":"")+"Correct answer or mark points: "+(m.right||text(m.answer));
+  location.hash="#ai";
+}
+function entry(id,m){
+  const card=el("div",undefined,"card");
+  const head=el("p",undefined,"meta"),a=el(m.unit?"a":"span",unitName(m.unit));if(m.unit)a.href="#"+m.unit;
+  head.append(a,document.createTextNode(" · "+m.from+" · "+m.date+(m.times>1?" · wrong "+m.times+" times":"")));card.append(head,block("qtext",m.q));
+  const answers=()=>{const d=el("details");d.append(el("summary","My answer and the correct one"));
+    if(m.mine){d.append(el("h4","You answered"),el("p",m.mine,"mine"));}
+    d.append(el("h4",m.right?"Correct answer":"Mark points"));d.append(m.right?el("p",m.right,"correct"):block("",m.answer));
+    if(m.why)d.append(el("h4","Why"),el("p",m.why));return d;};
+  const ans=answers();card.append(ans);
+  const set=change=>{const d=load();if(change)Object.assign(d[id],change);else delete d[id];store(d);paint();};
+  const row=el("div",undefined,"row");
+  row.append(btn("Try again",()=>{
+    ans.remove();row.remove();
+    const result=ok=>{card.append(el("p",ok?"Correct. Moved to fixed.":"Not yet. It stays in your notebook."),answers(),btn("Continue",()=>set(ok?{fixed:true}:{fixed:false,times:m.times+1})));};
+    if(m.options){const wrap=el("div",undefined,"opts");m.options.map(o=>[Math.random(),o]).sort((x,y)=>x[0]-y[0]).forEach(([,o])=>wrap.append(btn(o,e=>{[...wrap.children].forEach(b=>{b.disabled=true;if(b.textContent===m.right)b.classList.add("right");});if(o!==m.right)e.currentTarget.classList.add("wrong");result(o===m.right);},"opt")));card.append(wrap);}
+    else{const t=el("textarea");t.placeholder="Write your answer, then check it";const check=btn("Check",()=>{check.remove();const a=answers();a.open=true;const grade=el("div");grade.append(btn("I got it now",()=>set({fixed:true})),btn("Still wrong",()=>set({times:m.times+1})));card.append(a,grade);});card.append(t,check);}
+  }),btn("Explain with AI",()=>askAI(m)),btn(m.fixed?"Move back":"Mark as fixed",()=>set({fixed:!m.fixed})),btn("Remove",()=>set(null)));
+  card.append(row);return card;
+}
+function paint(){
+  out.textContent="";
+  const all=Object.entries(load()),open=all.filter(([,m])=>!m.fixed),fixed=all.length-open.length;
+  if(!all.length){out.append(el("p","Nothing here yet. Wrong answers in quizzes and review cards are saved for you. In mock tests and practice questions, press “Save to mistake notebook”."));return;}
+  out.append(el("p",open.length+" to fix, "+fixed+" fixed.","due"));
+  const count={};open.forEach(([,m])=>count[m.unit||""]=(count[m.unit||""]||0)+1);
+  if(open.length){out.append(el("h3","Your weakest topics"));const ul=el("ul");Object.entries(count).sort((a,b)=>b[1]-a[1]).slice(0,5).forEach(([u,n])=>ul.append(el("li",unitName(u)+": "+n)));out.append(ul);}
+  if(topic&&!count[topic])topic="";
+  const label=el("label","Show topic: "),sel=el("select");sel.append(new Option("all topics",""));Object.keys(count).filter(u=>u).sort().forEach(u=>sel.append(new Option(unitName(u),u)));sel.value=topic;sel.onchange=()=>{topic=sel.value;paint();};label.append(sel);out.append(label);
+  all.filter(([,m])=>!!m.fixed===showFixed&&(!topic||m.unit===topic)).sort((a,b)=>b[1].date.localeCompare(a[1].date)).forEach(([id,m])=>out.append(entry(id,m)));
+  out.append(btn(showFixed?"Back to mistakes to fix":"Show fixed ("+fixed+")",()=>{showFixed=!showFixed;paint();}));
+}
+addEventListener("hashchange",()=>{if(location.hash==="#mistakes")paint();});paint();
+})();
+</script>
+<script>
+(()=>{
+const KEY="markorbit-papers-v1";
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const get=(k,d)=>{try{return Object.assign(d,JSON.parse(localStorage.getItem(k))||{});}catch(e){return d;}};
+const range=(k,a,b)=>Array.from({length:b-a+1},(_,i)=>k+(a+i));
+const SUBJECTS=[
+ ["t","Computer Science 9618",[["Paper 1",range("t",1,8)],["Paper 2",range("t",9,12)],["Paper 3",range("t",13,20)],["Paper 4",["t21"]]]],
+ ["m","Mathematics 9709",[["Paper 1 (Pure 1)",range("m",1,8)],["Paper 5 (S1)",range("m",9,13)],["Paper 3 (Pure 3)",range("m",14,22)],["Paper 4 (Mechanics)",range("m",23,27)]]],
+ ["p","Physics 9702",[["Papers 1 and 2 (AS)",range("p",1,11)],["Paper 3 (practical)",["p12"]],["Paper 4",range("p",13,26)],["Paper 5",["p27"]]]]
+];
+const box=document.getElementById("readybox");if(!box)return;
+const name=u=>{const h=document.getElementById(u);return h?h.textContent.trim():u;};
+const day=n=>{const d=new Date();d.setDate(d.getDate()-n);return d.toLocaleDateString("en-CA");};
+let current="t";
+function paint(){
+  const prog=get("markorbit-progress-v1",{done:{},quiz:{},days:[]}),rev=get("markorbit-review-v1",{cards:{}}),mist=get("markorbit-mistakes-v1",{}),chosen=get(KEY,{});
+  box.textContent="";
+  const tabs=el("div",undefined,"tabs");SUBJECTS.forEach(([k,n])=>{const b=el("button",n.replace(/ \d+$/,""),k===current?"on":"");b.type="button";b.onclick=()=>{current=k;paint();};tabs.append(b);});box.append(tabs);
+  const [k,subject,papers]=SUBJECTS.find(s=>s[0]===current);
+  const pick=el("fieldset");pick.append(el("legend","Papers you are sitting"));
+  const on=papers.map(([p])=>!(chosen[k]||[]).includes(p));
+  papers.forEach(([p],i)=>{const l=el("label"),c=el("input");c.type="checkbox";c.checked=on[i];c.onchange=()=>{const off=new Set(chosen[k]||[]);c.checked?off.delete(p):off.add(p);chosen[k]=[...off];try{localStorage.setItem(KEY,JSON.stringify(chosen));}catch(e){}paint();};l.append(c,document.createTextNode(" "+p));pick.append(l);});
+  box.append(pick);
+  const mine=papers.filter((_,i)=>on[i]),units=mine.flatMap(p=>p[1]);
+  if(!units.length){box.append(el("p","Tick at least one paper."));return;}
+  const done=units.filter(u=>prog.done[u]);
+  const acc={},mocks={};
+  Object.entries(prog.quiz).forEach(([key,[got,max]])=>{const i=key.indexOf(":"),u=key.slice(0,i),tag=key.slice(i+1);if(!units.includes(u)||!max)return;
+    const a=acc[u]||(acc[u]=[0,0]);a[0]+=got;a[1]+=max;if(tag.startsWith("mock-")){const m=mocks[tag]||(mocks[tag]=[0,0]);m[0]+=got;m[1]+=max;}});
+  const tested=Object.keys(acc),sum=tested.reduce((s,u)=>[s[0]+acc[u][0],s[1]+acc[u][1]],[0,0]);
+  const pct=(a,b)=>b?Math.round(100*a/b):0;
+  const taken=Object.values(mocks),mockAvg=taken.length?Math.round(taken.reduce((s,[g,m])=>s+100*g/m,0)/taken.length):0;
+  const recent=new Set(prog.days.filter(d=>d>day(14))).size;
+  const today=day(0),due=Object.entries(rev.cards).filter(([id,c])=>units.includes(id.split(":")[0])&&c.due<=today).length;
+  const open=Object.values(mist).filter(m=>!m.fixed&&units.includes(m.unit));
+  const parts=[
+    ["Syllabus completion",pct(done.length,units.length),done.length+" of "+units.length+" topics marked as done",30],
+    ["Mock tests",mockAvg,taken.length?"average of "+taken.length+" mock"+(taken.length>1?"s":""):"no marked mock yet",30],
+    ["Topic accuracy",pct(sum[0],sum[1]),tested.length?"on the "+tested.length+" of "+units.length+" topics you have been tested on":"no quiz or mock scores yet",25],
+    ["Recent revision",Math.min(100,recent*10),"studied on "+recent+" of the last 14 days (10 days counts as full)",15]
+  ];
+  const total=Math.round(parts[0][1]*.3+mockAvg*Math.min(1,taken.length/2)*.3+parts[2][1]*(tested.length/units.length)*.25+parts[3][1]*.15);
+  const level=total>=80?"Well prepared":total>=60?"Getting there":total>=30?"Building up":"Just starting";
+  box.append(el("p",subject+": "+total+"% · "+level,"due"));
+  parts.forEach(([title,value,note])=>{const row=el("div",undefined,"meter"),bar=el("div",undefined,"bar"),fill=el("div");fill.style.width=value+"%";bar.append(fill);row.append(el("b",title+": "+(/^no /.test(note)?"not measured yet":value+"%")),bar,el("small",note));box.append(row);});
+  box.append(el("h3","By paper"));
+  const tb=el("table"),head=el("tr");["Paper","Done","Accuracy"].forEach(x=>head.append(el("th",x)));tb.append(head);
+  mine.forEach(([p,us])=>{const s=us.reduce((s,u)=>acc[u]?[s[0]+acc[u][0],s[1]+acc[u][1]]:s,[0,0]),r=el("tr");r.append(el("td",p),el("td",us.filter(u=>prog.done[u]).length+" / "+us.length),el("td",s[1]?pct(...s)+"%":"–"));tb.append(r);});box.append(tb);
+  box.append(el("h3","What to do next"));
+  const todo=el("ul"),item=(text,href)=>{const li=el("li"),a=el("a",text);a.href=href;li.append(a);todo.append(li);};
+  tested.filter(u=>acc[u][0]/acc[u][1]<.7).sort((a,b)=>acc[a][0]/acc[a][1]-acc[b][0]/acc[b][1]).slice(0,3).forEach(u=>item("Revise "+name(u)+" ("+pct(...acc[u])+"%)","#"+u));
+  if(open.length)item("Fix "+open.length+" mistake"+(open.length>1?"s":"")+" in your notebook","#mistakes");
+  if(due)item("Review "+due+" due card"+(due>1?"s":""),"#review");
+  const next=units.find(u=>!prog.done[u]);if(next)item("Study "+name(next),"#"+next);
+  if(taken.length<2)item("Take a timed mock test",k==="t"?"#mock":"#tests");
+  const untested=units.find(u=>prog.done[u]&&!acc[u]);if(untested)item("Take the quiz for "+name(untested),"#"+untested);
+  box.append(todo);
+  const how=el("details");how.append(el("summary","How is this worked out?"),el("p","Completion counts for 30%, mocks 30%, accuracy 25% and recent revision 15%. In the total, topics never tested count as zero for accuracy, and you need two mocks for full mock marks. It measures how much you have done on this site. It is not a grade prediction."));box.append(how);
+}
+[["v-home","trustlink"],["v-dash","trustlink"]].forEach(([id,cls])=>{const v=document.getElementById(id);if(!v)return;const p=el("p",undefined,cls),a=el("a","Check your exam readiness");a.href="#ready";p.append(a);v.prepend(p);});
+addEventListener("hashchange",()=>{if(location.hash==="#ready")paint();});paint();
+})();
+</script>
+<script>
+(()=>{
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const btn=(text,fn,cls)=>{const b=el("button",text,cls||"donebtn");b.type="button";b.onclick=fn;return b;};
+const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+const box=document.getElementById("practicebox"),bank=window.mkBank;if(!box||!bank)return;
+const range=(k,a,b)=>Array.from({length:b-a+1},(_,i)=>k+(a+i));
+const PAPERS={"Computer Science 9618":[["Paper 1: theory",range("t",1,8)],["Paper 2: problem solving and programming",range("t",9,12)],["Paper 3: advanced theory",range("t",13,20)],["Paper 4: practical programming",["t21"]]],
+ "Mathematics 9709":[["Paper 1: Pure 1",range("m",1,8)],["Paper 3: Pure 3",range("m",14,22)],["Paper 4: Mechanics",range("m",23,27)],["Paper 5: Statistics 1",range("m",9,13)]],
+ "Physics 9702":[["Paper 1: AS multiple choice topics",range("p",1,11)],["Paper 2: AS structured topics",range("p",1,11)],["Paper 3: practical skills",["p12"]],["Paper 4: A Level structured",range("p",13,26)],["Paper 5: planning and analysis",["p27"]]]};
+const LEVELS={any:"Any",easy:"Easy (quick multiple choice)",medium:"Medium (written, up to 3 marks)",hard:"Hard (written, 4 marks or more)"};
+const marks=c=>{if(c.ask)return 1;const t=c.front.map(n=>n.textContent).join(" ");const all=[...t.matchAll(/\[(\d+)\]/g)].reduce((s,m)=>s+ +m[1],0);return all||+(t.match(/(\d+)[- ]marks?/i)||[])[1]||4;};
+const level=c=>c.ask?"easy":marks(c)<=3?"medium":"hard";
+const unitName=u=>bank[u].title;
+let set={subject:"Mathematics 9709",paper:0,topic:"",level:"any",count:10,timed:true},clock=null;
+const stop=()=>{clearInterval(clock);clock=null;};
+const pool=()=>{const units=PAPERS[set.subject][set.paper][1].filter(u=>bank[u]&&(!set.topic||u===set.topic));return units.map(u=>bank[u].list.filter(c=>set.level==="any"||level(c)===set.level));};
+function field(text,options,value,change){const l=el("label",text),s=el("select");options.forEach(([v,t])=>s.append(new Option(t,v)));s.value=value;s.onchange=()=>change(s.value);l.append(s);return l;}
+function setup(){
+  stop();box.textContent="";
+  const again=k=>v=>{set[k]=v;if(k==="subject"){set.paper=0;set.topic="";}if(k==="paper")set.topic="";setup();};
+  box.append(field("Subject",Object.keys(PAPERS).map(s=>[s,s]),set.subject,again("subject")),
+    field("Paper",PAPERS[set.subject].map((p,i)=>[i,p[0]]),set.paper,v=>again("paper")(+v)),
+    field("Topic",[["","All topics in this paper"],...PAPERS[set.subject][set.paper][1].filter(u=>bank[u]).map(u=>[u,unitName(u)])],set.topic,again("topic")),
+    field("Difficulty",Object.entries(LEVELS),set.level,again("level")),
+    field("Questions",[5,10,20,30].map(n=>[n,n]),set.count,v=>again("count")(+v)),
+    field("Timer",[["1","Timed (1.5 minutes a mark)"],["0","No timer"]],set.timed?"1":"0",v=>again("timed")(v==="1")));
+  const total=pool().reduce((s,l)=>s+l.length,0);
+  box.append(el("p",total?total+" question"+(total>1?"s":"")+" match. You will get "+Math.min(total,set.count)+".":"No questions match. Try another difficulty or topic.","due"));
+  if(total)box.append(btn("Start practice",start));
+}
+function start(){
+  /* take from each topic in turn so one topic does not fill the set */
+  const lists=pool().filter(l=>l.length).map(shuffle),picked=[];
+  for(let i=0;picked.length<set.count&&lists.some(l=>l[i]);i++)shuffle(lists).forEach(l=>{if(l[i]&&picked.length<set.count)picked.push(l[i]);});
+  box.textContent="";
+  const total=picked.reduce((s,c)=>s+marks(c),0),bar=el("p",undefined,"timer");box.append(bar);
+  const items=picked.map((c,i)=>{
+    const d=el("div",undefined,"card"),a=el("a",unitName(c.unit));a.href="#"+c.unit;
+    d.append(el("p","Question "+(i+1)+" · "+marks(c)+" mark"+(marks(c)>1?"s":""),"meta"));
+    if(c.ask){d.append(el("p",c.ask,"ask"));shuffle([c.right,...c.wrong]).forEach(o=>{const l=el("label",undefined,"opt"),r=el("input");r.type="radio";r.name="pr"+i;r.value=o;l.append(r,document.createTextNode(" "+o));d.append(l);});}
+    else{d.append(window.mkCopy(c.front));const t=el("textarea");t.placeholder="Your answer";d.append(t);}
+    box.append(d);return {c,d,a};
+  });
+  const finish=btn("Finish and see answers",()=>mark(items,finish,bar));box.append(finish,btn("Cancel",setup));
+  if(set.timed){const end=Date.now()+total*90000;const tick=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));bar.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0")+" left";if(!s)mark(items,finish,bar);};tick();clock=setInterval(tick,1000);}
+  else bar.textContent="No timer · "+total+" marks";
+  bar.scrollIntoView();
+}
+function mark(items,finish,bar){
+  stop();finish.nextSibling.textContent="New practice set";finish.remove();bar.textContent="";
+  const result=el("div",undefined,"card");bar.after(result);
+  items.forEach(it=>{
+    const {c,d,a}=it;it.max=marks(c);it.got=0;
+    d.querySelector(".meta").append(document.createTextNode(" · "),a);
+    if(c.ask){
+      const picked=d.querySelector("input:checked");
+      d.querySelectorAll("input").forEach(r=>{r.disabled=true;if(r.value===c.right)r.parentNode.classList.add("right");else if(r.checked)r.parentNode.classList.add("wrong");});
+      it.got=picked&&picked.value===c.right?1:0;
+      if(picked&&!it.got&&window.mkMistake)window.mkMistake({unit:c.unit,q:el("p",c.ask).outerHTML,mine:picked.value,right:c.right,options:[c.right,...c.wrong],from:"Paper practice"});
+    }else{
+      const t=d.querySelector("textarea");t.readOnly=true;
+      const back=window.mkCopy(c.back);back.querySelectorAll(".mkbtn").forEach(x=>x.remove());
+      const l=el("label","Marks you earned: "),s=el("select");s.append(new Option("choose…",""));for(let n=0;n<=it.max;n++)s.append(new Option(n+" / "+it.max,n));
+      s.onchange=()=>{it.marked=s.value!=="";it.got=+s.value;report();};l.append(s);
+      const keep=btn("Save to mistake notebook",()=>{const q=window.mkCopy(c.front);keep.textContent=window.mkMistake&&window.mkMistake({unit:c.unit,q:q.innerHTML,mine:t.value.trim()||"(no answer)",answer:back.innerHTML,from:"Paper practice"})?"Saved to mistake notebook":"Could not save";});
+      d.append(el("h4","Model answer"),back,l,keep);
+    }
+  });
+  function report(){
+    const counted=items.filter(i=>i.c.ask||i.marked),got=counted.reduce((s,i)=>s+i.got,0),max=counted.reduce((s,i)=>s+i.max,0),left=items.length-counted.length;
+    result.textContent="";result.append(el("p",max?"Score: "+got+" / "+max+" ("+Math.round(100*got/max)+"%)":"Mark your written answers below to see your score.","due"));
+    if(left&&max)result.append(el("p",left+" written answer"+(left>1?"s":"")+" still to mark."));
+    const t={};counted.forEach(i=>{const a=t[i.c.unit]||(t[i.c.unit]=[0,0]);a[0]+=i.got;a[1]+=i.max;});
+    const ul=el("ul");Object.entries(t).forEach(([u,[g,m]])=>ul.append(el("li",unitName(u)+": "+g+" / "+m)));result.append(ul);
+    try{const K="markorbit-progress-v1",p=Object.assign({done:{},recent:[],quiz:{},days:[]},JSON.parse(localStorage.getItem(K)||"{}"));Object.entries(t).forEach(([u,v])=>p.quiz[u+":practice"]=v);
+      const today=new Date().toLocaleDateString("en-CA");if(!p.days.includes(today))p.days.push(today);localStorage.setItem(K,JSON.stringify(p));}catch(e){}
+  }
+  report();result.scrollIntoView();
+}
+addEventListener("hashchange",()=>{if(location.hash==="#practice"){if(!clock&&!box.querySelector(".card"))setup();}});
+setup();
+})();
+</script>
+<script>
+(()=>{
+const KEY="markorbit-saved-v1";
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const btn=(text,fn,cls)=>{const b=el("button",text,cls||"donebtn");b.type="button";b.onclick=fn;return b;};
+const hash=s=>{let h=5381;for(const c of s)h=(h*33+c.charCodeAt(0))>>>0;return h.toString(36);};
+const load=()=>{const d={items:{},cols:[]};try{Object.assign(d,JSON.parse(localStorage.getItem(KEY))||{});}catch(e){}return d;};
+const store=d=>{try{localStorage.setItem(KEY,JSON.stringify(d));return true;}catch(e){alert("This browser is blocking storage, so this could not be saved.");return false;}};
+const units={},heads={},blocks={},rows={};
+const getItem=(d,id,h)=>d.items[id]||(d.items[id]={unit:h.unit,title:h.title,cols:[],note:""});
+const tidy=(d,id)=>{const m=d.items[id];if(m&&!m.mark&&!m.note&&!m.bm)delete d.items[id];};
+
+/* bookmark and note buttons under each heading */
+document.querySelectorAll("section.ch").forEach(sec=>{
+  const top=sec.querySelector("h2[id]");if(!top||!/^[tmp]\d+$/.test(top.id))return;
+  const u=top.id;units[u]=top.textContent.trim();
+  sec.querySelectorAll("h2[id], h3, h4").forEach(h=>{
+    if(h.closest("details,.q4"))return;
+    const title=h.textContent.trim(),id=u+":"+hash(title);if(heads[id])return;heads[id]={unit:u,title,el:h};
+    const row=el("div",undefined,"bm");h.after(row);rows[id]=row;drawRow(id);
+  });
+  sec.querySelectorAll("p, li, td").forEach(b=>{if(b.closest("details.quiz,.report,.bm"))return;const k=u+":"+hash(b.textContent);if(!blocks[k])blocks[k]=b;});
+});
+function drawRow(id){
+  const row=rows[id],h=heads[id],m=load().items[id];row.textContent="";
+  const toggle=btn(m&&m.bm?"Bookmarked":"Bookmark",()=>{const d=load(),x=getItem(d,id,h);x.bm=!x.bm;tidy(d,id);if(store(d))drawRow(id);},m&&m.bm?"on":"plain");
+  const edit=btn(m&&m.note?"Edit note":"Add note",()=>{
+    if(row.querySelector("textarea"))return;
+    const t=el("textarea");t.value=(load().items[id]||{}).note||"";t.setAttribute("aria-label","My note on "+h.title);
+    row.append(t,btn("Save note",()=>{const d=load();getItem(d,id,h).note=t.value.trim();tidy(d,id);if(store(d))drawRow(id);},"plain"));t.focus();},"plain");
+  row.append(toggle,edit);if(m&&m.note)row.append(el("p",m.note,"mynote"));
+}
+
+/* highlighting: select words, then press the button that appears */
+function wrap(block,start,len,id){
+  const walk=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),nodes=[];let n,pos=0;
+  while((n=walk.nextNode())){nodes.push([n,pos]);pos+=n.data.length;}
+  nodes.forEach(([node,p])=>{const a=Math.max(0,start-p),b=Math.min(node.data.length,start+len-p);if(b<=a||node.parentNode.closest("svg"))return;
+    const mid=node.splitText(a);mid.splitText(b-a);const mk=el("mark");mk.dataset.id=id;mid.before(mk);mk.append(mid);});
+}
+const unwrap=id=>document.querySelectorAll('mark[data-id="'+id+'"]').forEach(m=>{const p=m.parentNode;m.replaceWith(...m.childNodes);p.normalize();});
+Object.entries(load().items).forEach(([id,m])=>{if(m.mark&&blocks[m.mark.block])wrap(blocks[m.mark.block],m.mark.start,m.mark.len,id);});
+let pending=null;
+const hl=btn("Highlight",()=>{
+  if(!pending)return;const {block,key,start,len,text,unit}=pending,id="h"+hash(key+":"+start+":"+len),d=load();
+  d.items[id]={unit,title:text,cols:[],note:"",mark:{block:key,start,len}};
+  if(store(d)){wrap(block,start,len,id);getSelection().removeAllRanges();}hl.hidden=true;pending=null;
+},"hlbtn");
+hl.hidden=true;hl.onpointerdown=e=>e.preventDefault();document.body.append(hl);
+document.addEventListener("selectionchange",()=>{
+  const s=getSelection();pending=null;
+  if(s.rangeCount&&!s.isCollapsed){
+    const r=s.getRangeAt(0),node=r.commonAncestorContainer,base=node.nodeType===1?node:node.parentElement,block=base.closest("p, li, td"),sec=block&&block.closest("section.ch");
+    if(sec&&!block.closest("details.quiz,.report,.bm")){
+      const pre=document.createRange();pre.selectNodeContents(block);pre.setEnd(r.startContainer,r.startOffset);
+      const unit=sec.querySelector("h2[id]").id,text=r.toString(),key=Object.keys(blocks).find(k=>blocks[k]===block);
+      if(key&&text.trim())pending={block,key,unit,start:pre.toString().length,len:text.length,text:text.trim()};
+    }
+  }
+  hl.hidden=!pending;
+});
+document.addEventListener("click",e=>{const m=e.target.closest&&e.target.closest("mark[data-id]");if(!m||!getSelection().isCollapsed)return;
+  if(confirm("Remove this highlight?")){const id=m.dataset.id,d=load();delete d.items[id];if(store(d))unwrap(id);}});
+
+/* the saved page and collections */
+const out=document.getElementById("savedbox");if(!out)return;
+let filter="";
+function go(id,m){
+  location.hash="#"+m.unit;
+  setTimeout(()=>{const t=m.mark?document.querySelector('mark[data-id="'+id+'"]'):heads[id]&&heads[id].el;if(!t)return;for(let d=t.closest("details");d;d=d.parentElement.closest("details"))d.open=true;t.scrollIntoView({block:"center"});},250);
+}
+function paint(){
+  out.textContent="";const d=load(),all=Object.entries(d.items);
+  const make=el("div",undefined,"newcol"),name=el("input");name.placeholder="New collection, e.g. Week before exam";name.setAttribute("aria-label","New collection name");
+  make.append(name,btn("Create",()=>{const n=name.value.trim(),x=load();if(!n||x.cols.includes(n))return;x.cols.push(n);if(store(x)){filter=n;paint();}}));
+  const sel=el("select");sel.setAttribute("aria-label","Show collection");sel.append(new Option("Everything saved",""));d.cols.forEach(c=>sel.append(new Option("Collection: "+c,c)));sel.value=filter;sel.onchange=()=>{filter=sel.value;paint();};
+  out.append(make,sel);
+  if(filter)out.append(btn("Delete this collection",()=>{if(!confirm("Delete the collection? The saved items stay."))return;const x=load();x.cols=x.cols.filter(c=>c!==filter);Object.values(x.items).forEach(m=>m.cols=m.cols.filter(c=>c!==filter));if(store(x)){filter="";paint();}}));
+  const shown=all.filter(([,m])=>!filter||m.cols.includes(filter));
+  if(!all.length)out.append(el("p","Nothing saved yet. In any topic, press Bookmark or Add note under a heading, or select some words and press Highlight."));
+  else if(!shown.length)out.append(el("p","This collection is empty. Choose “Everything saved”, then use “Add to collection” on an item."));
+  shown.sort((a,b)=>a[1].unit.localeCompare(b[1].unit,undefined,{numeric:true})).forEach(([id,m])=>{
+    const card=el("div",undefined,"card");
+    card.append(el("p",units[m.unit]+" · "+(m.mark?"Highlight":m.bm?"Bookmark":"Note"),"meta"));
+    card.append(m.mark?el("p","“"+m.title+"”","quote"):el("b",m.title));
+    if(m.note)card.append(el("p",m.note,"mynote"));
+    const row=el("div"),change=f=>{const x=load();f(x,x.items[id]);if(store(x))paint();};
+    row.append(btn("Open",()=>go(id,m)));
+    if(d.cols.length){const add=el("select");add.setAttribute("aria-label","Add to collection");add.append(new Option("Add to collection…",""));d.cols.filter(c=>!m.cols.includes(c)).forEach(c=>add.append(new Option(c,c)));add.onchange=()=>change((x,i)=>i.cols.push(add.value));row.append(add);}
+    if(filter)row.append(btn("Take out",()=>change((x,i)=>i.cols=i.cols.filter(c=>c!==filter))));
+    row.append(btn("Delete",()=>{if(!confirm("Delete this saved item?"))return;change(x=>delete x.items[id]);if(m.mark)unwrap(id);else if(rows[id])drawRow(id);}));
+    card.append(row);if(m.cols.length)card.append(el("p","In: "+m.cols.join(", "),"meta"));out.append(card);
+  });
+  if(all.length)out.append(btn("Download my notes",()=>{const text=shown.map(([,m])=>units[m.unit]+"\n"+m.title+(m.note?"\nMy note: "+m.note:"")).join("\n\n");const a=el("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain"}));a.download="markorbit-notes.txt";a.click();}));
+}
+addEventListener("hashchange",()=>{if(location.hash==="#saved")paint();});paint();
+})();
+</script>
+<script>(()=>{const root=document.documentElement,nav=document.getElementById("site"),b=document.createElement("button");b.type="button";b.className="themebtn";
+const label=()=>{b.textContent=root.classList.contains("dark")?"Light mode":"Dark mode";b.setAttribute("aria-pressed",root.classList.contains("dark"));};
+b.onclick=()=>{root.classList.toggle("dark");try{localStorage.setItem("markorbit-theme",root.classList.contains("dark")?"dark":"light")}catch(e){}label();};
+label();(nav.querySelector(".sform")||nav.lastElementChild).before(b);})();</script>
+<script>
+(()=>{
+/* ---- SETUP: fill these two in, nothing else needs to change ---- */
+const GOATCOUNTER="";  /* your GoatCounter code, e.g. "markorbit" for markorbit.goatcounter.com */
+const FORM_LINK="";    /* Google Form "pre-filled link" made with the answers TYPE, TOPIC and MESSAGE */
+const ISSUES="https://github.com/markorbit-study/markorbit-study.github.io/issues/new";
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const get=k=>{try{return localStorage.getItem(k);}catch(e){return null;}},put=(k,v)=>{try{localStorage.setItem(k,v);}catch(e){}};
+const hash=s=>{let h=5381;for(const c of s)h=(h*33+c.charCodeAt(0))>>>0;return h.toString(36);};
+const units={};document.querySelectorAll("section.ch h2[id]").forEach(h=>{if(/^[tmp]\d+$/.test(h.id))units[h.id]=h.textContent.trim();});
+const SUBJECT={t:"Computer Science",m:"Maths",p:"Physics"};
+
+/* ---- anonymous counting ---- */
+const counting=()=>GOATCOUNTER&&get("markorbit-nocount")!=="1";
+const queue=[];
+const flush=()=>{if(window.goatcounter&&window.goatcounter.count)while(queue.length)window.goatcounter.count(queue.shift());};
+const send=o=>{if(!counting())return;queue.push(o);flush();};
+window.mkTrack=(name,title)=>send({path:name,title:title||name,event:true});
+const view=()=>{const id=location.hash.slice(1)||"home";send({path:"/"+id,title:units[id]||id});if(units[id])window.mkTrack("subject/"+SUBJECT[id[0]]);};
+if(counting()){
+  window.goatcounter={no_onload:true};
+  const s=el("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://"+GOATCOUNTER+".goatcounter.com/count";s.onload=flush;document.head.append(s);
+  const today=new Date().toLocaleDateString("en-CA"),first=get("markorbit-first");
+  if(!first){put("markorbit-first",today);window.mkTrack("visitor/new");}
+  else if(first!==today&&get("markorbit-last")!==today){put("markorbit-last",today);window.mkTrack("visitor/returning");}
+  view();addEventListener("hashchange",view);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest&&e.target.closest(".quiz button");if(!b)return;
+  const row=b.parentElement,h=b.closest("section.ch").querySelector("h2[id]"),ask=row.previousElementSibling.textContent.replace(/^\d+\.\s*/,"");
+  window.mkTrack("attempt/"+h.id+"/"+hash(ask),units[h.id]+": "+ask);
+},true);
+
+/* ---- feedback page ---- */
+const box=document.getElementById("feedbackbox");if(!box)return;
+const TYPES=["Suggest a new topic","Wrong explanation","More questions please","Something else"];
+const pre={type:TYPES[0],unit:"",part:""};
+function field(text,node){const l=el("label",text);l.append(node);return l;}
+function form(){
+  box.textContent="";
+  const type=el("select"),topic=el("select"),msg=el("textarea"),out=el("p");
+  TYPES.forEach(t=>type.append(new Option(t,t)));type.value=pre.type;
+  topic.append(new Option("Not about one topic",""));Object.entries(units).forEach(([u,n])=>topic.append(new Option(SUBJECT[u[0]]+": "+n,u)));topic.value=pre.unit;
+  msg.value=pre.part?"About “"+pre.part+"”: ":"";msg.placeholder="What should change? Do not include your name or contact details.";msg.maxLength=1000;
+  const b=el("button","Send feedback","donebtn");b.type="button";
+  b.onclick=async()=>{
+    const text=msg.value.trim();if(text.length<5){out.textContent="Write a few words first.";return;}
+    const about=topic.value?topic.options[topic.selectedIndex].text:"General";
+    window.mkTrack("feedback/"+type.value);
+    if(!FORM_LINK){window.open(ISSUES+"?title="+encodeURIComponent(type.value+": "+about)+"&body="+encodeURIComponent(text),"_blank","noopener");out.textContent="A GitHub page has opened. Press “Submit new issue” there to send it (needs a free GitHub account).";return;}
+    const link=new URL(FORM_LINK),data=new URLSearchParams(),values={TYPE:type.value,TOPIC:about,MESSAGE:text};
+    link.searchParams.forEach((v,k)=>{if(k.startsWith("entry."))data.append(k,values[v]||v);});
+    b.disabled=true;
+    try{await fetch(link.origin+link.pathname.replace(/viewform$/,"formResponse"),{method:"POST",mode:"no-cors",body:data});msg.value="";out.textContent="Sent. Thank you.";}
+    catch(e){out.textContent="Could not send. Check your internet and try again.";}
+    b.disabled=false;
+  };
+  box.append(field("What is it?",type),field("Topic",topic),field("Your message",msg),b,out);
+  const p=el("div",undefined,"privacy");
+  p.append(el("h3","Privacy"),el("p",GOATCOUNTER?"The site counts visits and which topics, questions and searches are used, with GoatCounter. It uses no cookies and does not ask who you are. Do not type personal details into search or feedback.":"The site does not count visits at the moment. Feedback is only sent when you press the button."));
+  if(GOATCOUNTER){const l=el("label"),c=el("input");c.type="checkbox";c.checked=get("markorbit-nocount")==="1";c.onchange=()=>put("markorbit-nocount",c.checked?"1":"0");l.append(c,document.createTextNode(" Do not count my visits"));p.append(l);}
+  box.append(p);
+}
+window.mkFeedback=(type,unit,part)=>{Object.assign(pre,{type,unit:unit||"",part:part||""});form();location.hash="#feedback";};
+
+/* ---- rate an explanation: sits beside Bookmark and Add note ---- */
+function rate(row){
+  if(row.querySelector(".rate"))return;
+  let h=row.previousElementSibling;if(!h||!/^H[234]$/.test(h.tagName))return;
+  const sec=row.closest("section.ch"),u=sec.querySelector("h2[id]").id,title=h.textContent.trim(),key=u+":"+hash(title),wrap=el("span",undefined,"rate");
+  const unclear=el("button","Not clear?","plain");unclear.type="button";
+  unclear.onclick=()=>{window.mkTrack("rate-unclear/"+key,units[u]+": "+title);window.mkFeedback("Wrong explanation",u,title);};
+  if(GOATCOUNTER){const ok=el("button",get("markorbit-rate-"+key)?"Thanks":"Helpful","plain");ok.type="button";ok.disabled=!!get("markorbit-rate-"+key);
+    ok.onclick=()=>{put("markorbit-rate-"+key,"1");window.mkTrack("rate-helpful/"+key,units[u]+": "+title);ok.textContent="Thanks";ok.disabled=true;};wrap.append(ok);}
+  wrap.append(unclear);row.prepend(wrap);
+}
+document.querySelectorAll(".bm").forEach(row=>{rate(row);new MutationObserver(()=>rate(row)).observe(row,{childList:true});});
+
+[["v-home","Send feedback or suggest a topic"]].forEach(([id,text])=>{const v=document.getElementById(id);if(!v)return;const p=el("p",undefined,"trustlink"),a=el("a",text);a.href="#feedback";p.append(a);v.append(p);});
+form();
 })();
 </script>
 </body></html>
