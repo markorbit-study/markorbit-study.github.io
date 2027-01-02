@@ -199,8 +199,25 @@ body{margin:0;background:#e9e6df}[hidden]{display:none!important}
 .sim .bits{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;text-align:center;font:13px system-ui,sans-serif;margin:8px 0}
 .sim .bits div{border:1px solid var(--a);border-radius:6px;padding:4px 0}.sim .bits div.on{background:var(--a);color:#fff}
 .sim .bits div b{display:block;font-size:20px}.sim .bits div:nth-child(4){margin-right:5px}.sim .bits div:nth-child(5){margin-left:5px}
-</style><style>pre{white-space:pre-wrap!important;overflow-wrap:anywhere}</style></head><body>
-<nav id="site"><a href="#home">Home</a><a href="#cs">CS notes</a><a href="#maths">Maths</a><a href="#phy">Physics</a><a href="#tests">Mock tests</a><a href="#ai">Ask AI</a></nav>
+</style><style>pre{white-space:pre-wrap!important;overflow-wrap:anywhere}</style><style>.donebtn{display:block;margin:28px auto 8px;padding:12px 22px;font:600 16px system-ui,sans-serif;border:2px solid #2f4b73;border-radius:24px;background:#fff;color:#2f4b73;cursor:pointer}.donebtn.on{background:#1f5c43;border-color:#1f5c43;color:#fff}
+#v-dash{max-width:720px;margin:0 auto;padding:18px;font:17px/1.6 system-ui,sans-serif;color:#222}#v-dash .track{height:14px;background:#d8d3c8;border-radius:8px;overflow:hidden}#v-dash .track div{height:100%}#v-dash .pbar p{margin:16px 0 4px;font-weight:600}
+#v-dash ul{list-style:none;padding:0}#v-dash li{padding:6px 0;border-bottom:1px solid #d8d3c8}#v-dash .tag{display:inline-block;min-width:64px;font-size:13px;color:#555}#v-dash a{color:#2f4b73}#v-dash summary{cursor:pointer;padding:6px 0}</style><style>.exnav{position:fixed;right:12px;bottom:12px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font:15px system-ui,sans-serif;max-width:calc(100vw - 24px)}.extoggle{padding:11px 16px;border-radius:24px;border:0;background:#2f4b73;color:#fff;font-weight:700;box-shadow:0 2px 8px #0005}
+.exgrid{display:flex;flex-wrap:wrap;gap:6px;width:300px;max-width:100%;max-height:50vh;overflow:auto;background:#fff;border:1px solid #999;border-radius:12px;padding:10px;box-sizing:border-box}.exgrid[hidden],.exnav[hidden]{display:none}.exgrid button{min-width:42px;padding:8px 4px;border:1px solid #888;border-radius:6px;background:#fff;color:#222}.exgrid button.ans{background:#cfe0f5}.exgrid button.flg{background:#f6c76b}
+.flag{margin-top:6px;font:13px system-ui,sans-serif;padding:5px 10px;border:1px solid #999;border-radius:14px;background:#fff;color:#444}.part.flagged{outline:3px solid #f6c76b;outline-offset:4px}.exres{background:#fff;color:#222;border:2px solid #2f4b73;border-radius:12px;padding:12px;margin:12px 0;overflow-x:auto}.exres table{width:100%;border-collapse:collapse}.exres td,.exres th{border:1px solid #ddd;padding:6px;text-align:left;font-size:14px}</style><style>#site .sform{display:flex;gap:6px;flex-basis:100%;justify-content:center}#site #sbox{width:min(420px,100%);padding:8px 14px;border-radius:20px;border:0;font:16px system-ui,sans-serif}#site #sbtn{border:0;border-radius:20px;padding:8px 14px;background:#fff;color:#222;font:600 15px system-ui,sans-serif}
+#v-search{max-width:720px;margin:0 auto;padding:18px;font:16px/1.5 system-ui,sans-serif;color:#222}#v-search select{padding:8px;margin:0 6px 8px 0;max-width:100%;font:15px system-ui,sans-serif}#v-search .hit{display:block;width:100%;text-align:left;background:#fff;color:#222;border:1px solid #cbbfae;border-radius:10px;padding:10px 12px;margin:8px 0;font:inherit;cursor:pointer}#v-search .hit small,#v-search .hit b,#v-search .hit span{display:block}#v-search .hit small{color:#666}#v-search .hit span{color:#444;font-size:14px}.found{background:#ffe9a8}</style><style>.viz .vrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.viz .vrow label{display:inline-flex;grid-template-columns:none;gap:6px;margin:0}.viz .vrow input{width:auto;max-width:190px;padding:6px;font:15px monospace}.viz button{padding:7px 14px;border:1px solid var(--a);border-radius:18px;background:#fff;color:var(--a);font:600 14px system-ui,sans-serif;cursor:pointer}
+.viz .cells{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0;min-height:42px}.viz .cells span{min-width:38px;padding:8px 6px;text-align:center;border:2px solid var(--a);border-radius:8px;font:700 16px system-ui,sans-serif}.viz .cells .hi{background:#ffd66b}.viz .cells .off{opacity:.3}.viz .regs span{min-width:56px}.viz .regs small,.viz .regs strong{display:block}
+.viz .track2{position:relative;height:52px;border-bottom:4px solid #888;margin:10px 0}.viz .blk{position:absolute;left:0;bottom:0;width:54px;height:40px;line-height:40px;text-align:center;background:var(--a);color:#fff;border-radius:6px;font:700 13px system-ui,sans-serif}</style><style>#v-trust{max-width:720px;margin:0 auto;padding:18px;font:16px/1.6 system-ui,sans-serif;color:#222}#v-trust a{color:#2f4b73}#v-trust summary{cursor:pointer;font-weight:700;padding:8px 0}#v-trust ul{list-style:none;padding-left:4px}#v-trust li{padding:3px 0}
+.report{text-align:center;font:14px system-ui,sans-serif;margin:8px 0}.report a{color:#555}.orig{display:inline-block;font:600 12px system-ui,sans-serif;background:#eee8da;color:#555;border-radius:10px;padding:2px 9px;margin-bottom:4px}.trustlink{text-align:center;font:600 15px system-ui,sans-serif}</style></head><body>
+<nav id="site"><a href="#home">Home</a><a href="#cs">CS notes</a><a href="#maths">Maths</a><a href="#phy">Physics</a><a href="#tests">Mock tests</a><a href="#ai">Ask AI</a><a href="#dash">My progress</a><div class="sform"><input id="sbox" type="search" placeholder="Search notes" aria-label="Search notes"><button id="sbtn" type="button">Search</button></div></nav>
+<div class="view" id="v-search" hidden><h2>Search</h2><select id="fsub" aria-label="Subject"></select><select id="fpap" aria-label="Paper"></select><select id="ftop" aria-label="Topic"></select><div id="sresults" aria-live="polite"></div></div>
+<div class="view" id="v-trust" hidden><h2>About and accuracy</h2>
+<p>Markorbit is an independent student project. It is not made or approved by Cambridge. The notes can contain mistakes, so check anything important against the syllabus and mark schemes.</p>
+<h3>Practice questions and past papers</h3><ul><li><b>Practice questions, quizzes and mock tests here are original.</b> They are not Cambridge past-paper questions. Some mock papers are AI-written, and say so on their page.</li><li>“What past papers ask” summarises what real papers have tested. Codes such as s24/12 point to a paper: May/June 2024, paper 12.</li><li>Get real past papers and mark schemes from your school or Cambridge.</li></ul>
+<h3>Syllabus coverage</h3><p>A tick means the topic has notes on this site. It does not mean every sentence has been checked by a teacher.</p><div id="checklist"></div>
+<h3>Found a mistake?</h3><p><a id="generalreport" href="#trust">Report it</a>, or use the link at the bottom of any topic. Say which topic, what is wrong and where the correct version comes from.</p>
+<h3>Changelog</h3><ul><li><b>2 January 2027:</b> progress dashboard, search, mock test navigation and topic results, step-through visuals, this page.</li><li><b>2 January 2027:</b> classes explained from the beginning in CS Paper 4.</li><li><b>1 January 2027:</b> much more detail on Paper 3 integration.</li><li><b>31 December 2026:</b> site first published.</li></ul></div>
+<div class="view" id="v-dash" hidden><h2>My progress</h2><p>Saved only in this browser on this device. Nothing is sent anywhere.</p><div id="dashbody"></div></div>
+
 <div class="view" id="v-home" hidden>
 
 <div class="book"><header class="cover"><h1>Markorbit</h1><p>Pick a subject and start reading</p></header>
@@ -211,7 +228,7 @@ body{margin:0;background:#e9e6df}[hidden]{display:none!important}
 <a class="card ph" href="#phy"><span class="icon">⚛</span><span><b>Physics 9702</b><small>11 topics and Paper 3 practical · Open notes →</small></span></a>
 </div>
 <p class="toc"><a href="#tests" style="--c:#2f4b73">Mock tests: Physics, Maths, CS</a><a href="#ai" style="--c:#2f4b73">Ask AI a question</a></p>
-<p><small>Independent student project, not affiliated with Cambridge. Practice questions here are original.</small></p>
+<p><small>Independent student project, not affiliated with Cambridge. Practice questions here are original.</small></p><p class="trustlink"><a href="#trust">About, accuracy and changelog</a></p><p><small></small></p>
 </main>
 </div>
 </div>
@@ -4467,7 +4484,7 @@ $("ask").onclick=async()=>{
 
 })();
 (()=>{
-  const titles={home:"Markorbit",cs:"Computer Science 9618",maths:"Maths 9709",phy:"Physics 9702",mock:"CS 9618 Mock Test",tests:"Mock tests",ai:"Ask AI"};
+  const titles={home:"Markorbit",cs:"Computer Science 9618",maths:"Maths 9709",phy:"Physics 9702",mock:"CS 9618 Mock Test",tests:"Mock tests",ai:"Ask AI",dash:"My progress",search:"Search",trust:"About and accuracy"};
   let last="";
   function route(){
     const h=location.hash.slice(1), v=/^t\d+$/.test(h)?"cs":/^m\d+$/.test(h)?"maths":/^p\d+$/.test(h)?"phy":(titles[h]?h:"home");
@@ -4678,6 +4695,279 @@ document.querySelectorAll('[data-sim]').forEach(el=>{
     const[g,r]=d.fn(v);el.querySelector('.pic').innerHTML=g;el.querySelector('.rd').innerHTML=r};
   ins.forEach(i=>i.addEventListener('input',draw));draw();
 });
+})();
+</script>
+<script>
+(()=>{
+const KEY="markorbit-progress-v1";
+const SUBJECTS=[["t","Computer Science 9618","#2f4b73"],["m","Maths 9709","#1f5c43"],["p","Physics 9702","#7a4632"]];
+let data={done:{},recent:[],quiz:{},days:[]}, canSave=true;
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s)data=Object.assign({done:{},recent:[],quiz:{},days:[]},s);}catch(e){canSave=false;}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch(e){canSave=false;}}
+const day=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function studied(){const t=day(new Date());if(!data.days.includes(t)){data.days.push(t);data.days=data.days.slice(-400);}}
+function streak(){const d=new Date();if(!data.days.includes(day(d)))d.setDate(d.getDate()-1);let n=0;while(data.days.includes(day(d))){n++;d.setDate(d.getDate()-1);}return n;}
+const units={};
+document.querySelectorAll("section.ch").forEach(sec=>{
+  const h=sec.querySelector("h2[id]"); if(!h||!/^[tmp]\d+$/.test(h.id))return;
+  units[h.id]={name:h.textContent.trim(),sec};
+  const b=document.createElement("button"); b.className="donebtn"; b.type="button"; b.dataset.u=h.id;
+  b.onclick=()=>{load();if(data.done[h.id])delete data.done[h.id];else{data.done[h.id]=1;studied();}save();paint();};
+  sec.appendChild(b);
+});
+function paint(){document.querySelectorAll(".donebtn").forEach(b=>{const d=!!data.done[b.dataset.u];b.textContent=d?"✓ Done (tap to undo)":"Mark this topic as done";b.classList.toggle("on",d);});}
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
+function link(id,extra){const p=el("li"),a=el("a",units[id].name);a.href="#"+id;const s=SUBJECTS.find(x=>x[0]===id[0]);p.append(el("span",s[1].split(" ")[0]==="Computer"?"CS":s[1].split(" ")[0],"tag"),a);if(extra)p.append(el("span"," "+extra));return p;}
+function bar(label,done,total,colour){const w=el("div",undefined,"pbar"),pc=total?Math.round(100*done/total):0;w.append(el("p",label+": "+pc+"% ("+done+" of "+total+" topics)"));const t=el("div",undefined,"track"),f=el("div");f.style.width=pc+"%";f.style.background=colour;t.append(f);w.append(t);return w;}
+function list(box,ids,empty,extra){if(!ids.length){box.append(el("p",empty));return;}const u=el("ul");ids.forEach(i=>u.append(link(i,extra&&extra(i))));box.append(u);}
+function dash(){
+  const box=document.querySelector("#dashbody"); if(!box)return; box.textContent="";
+  const ids=Object.keys(units), n=ids.filter(i=>data.done[i]).length, s=streak();
+  if(!canSave)box.append(el("p","Your browser is blocking storage, so progress cannot be saved here."));
+  box.append(bar("Overall",n,ids.length,"#2f4b73"),el("p","Study streak: "+s+(s===1?" day":" days")));
+  SUBJECTS.forEach(([k,name,c])=>{const m=ids.filter(i=>i[0]===k);box.append(bar(name,m.filter(i=>data.done[i]).length,m.length,c));});
+  const scores={};Object.entries(data.quiz).forEach(([key,v])=>{const u=key.split(":")[0];if(!units[u])return;const a=scores[u]||(scores[u]=[0,0]);a[0]+=v[0];a[1]+=v[1];});
+  const weak=Object.keys(scores).filter(u=>scores[u][0]/scores[u][1]<0.7).sort((a,b)=>scores[a][0]/scores[a][1]-scores[b][0]/scores[b][1]);
+  box.append(el("h3","Weak topics"));
+  list(box,weak,Object.keys(scores).length?"Nothing below 70%.":"Take a quiz or a mock. Quiz or saved mock scores below 70% show up here.",u=>"score: "+scores[u][0]+" / "+scores[u][1]);
+  box.append(el("h3","Recently studied"));list(box,data.recent.filter(i=>units[i]),"Open a topic and it will appear here.");
+  box.append(el("h3","Topics"));
+  SUBJECTS.forEach(([k,name])=>{const m=ids.filter(i=>i[0]===k).sort((a,b)=>+a.slice(1)-+b.slice(1));
+    [["left to do",m.filter(i=>!data.done[i])],["completed",m.filter(i=>data.done[i])]].forEach(([word,l])=>{const d=el("details");d.append(el("summary",name+": "+l.length+" "+word));list(d,l,"None.");box.append(d);});});
+  const r=el("button","Reset my progress","donebtn");r.type="button";r.onclick=()=>{if(confirm("Delete all saved progress on this device?")){data={done:{},recent:[],quiz:{},days:[]};save();paint();dash();}};box.append(r);
+}
+function visit(){const h=location.hash.slice(1);load();if(units[h]){data.recent=[h,...data.recent.filter(i=>i!==h)].slice(0,6);studied();save();}paint();if(h==="dash")dash();}
+document.addEventListener("click",e=>{
+  const q=e.target.closest&&e.target.closest(".quiz"); if(!q||e.target.tagName!=="BUTTON")return;
+  const sec=q.closest("section.ch"), h=sec&&sec.querySelector("h2[id]"); if(!h||!units[h.id])return;
+  setTimeout(()=>{const m=q.textContent.match(/Score: (\d+) \/ (\d+)/);if(!m)return;load();data.quiz[h.id+":"+[...sec.querySelectorAll(".quiz")].indexOf(q)]=[+m[1],+m[2]];studied();save();},0);
+});
+addEventListener("hashchange",visit); visit();
+})();
+</script>
+<script>
+const MCQ_TOPICS={"Which is an SI base unit?": "p1", "The base units of power are": "p1", "The mass of a cube is known to 2% and its side to 1%. The percentage uncertainty in its density is": "p1", "Which quantity is a vector?": "p1", "A car starts from rest and accelerates at 2.5 m s⁻² for 6.0 s. The distance travelled is": "p2", "A stone is dropped. Ignoring air resistance, its speed after 2.0 s is": "p2", "The area under a velocity–time graph gives": "p2", "A ball leaves a 20 m high cliff horizontally at 10 m s⁻¹. How far from the base does it land? (no air resistance)": "p2", "A resultant force of 12 N acts on a 3.0 kg mass. Its acceleration is": "p3", "A 0.50 kg ball hits a wall at 4.0 m s⁻¹ and rebounds at 3.0 m s⁻¹. The size of its change in momentum is": "p3", "For an object falling at terminal velocity, the resultant force is": "p3", "A 2.0 kg trolley at 3.0 m s⁻¹ sticks to a 1.0 kg trolley at rest. Their speed is": "p3", "In a perfectly elastic collision, which are conserved?": "p3", "A 30 N force acts at 90° to a bar, 0.40 m from the pivot. Its moment is": "p4", "A couple has two 8.0 N forces 0.25 m apart. Its torque is": "p4", "The pressure due to 5.0 m of water (density 1000 kg m⁻³) is": "p4", "The upthrust on 2.0 × 10⁻³ m³ fully under a liquid of density 800 kg m⁻³ is": "p4", "A crane lifts 200 kg through 15 m in 30 s. Its useful power is": "p5", "The speed of an object doubles. Its kinetic energy is multiplied by": "p5", "A car moves at a steady 20 m s⁻¹ against 800 N of resistance. The useful power is": "p5", "A spring of constant 200 N m⁻¹ is stretched 0.10 m. The energy stored is": "p6", "A wire has stress 2.0 × 10⁸ Pa and Young modulus 2.0 × 10¹¹ Pa. Its strain is": "p6", "Wire Y has twice the length and twice the diameter of wire X (same material, same load). Its extension compared with X is": "p6", "A wave has frequency 50 Hz and wavelength 6.0 m. Its speed is": "p7", "Which wave cannot be polarised?": "p7", "The amplitude of a wave of intensity I is halved. The new intensity is": "p7", "Polarised light of intensity I₀ meets a filter at 45° to its plane. The transmitted intensity is": "p7", "A 0.80 m string fixed at both ends vibrates in two loops. The wavelength is": "p8", "In a double-slit experiment the slit separation is increased. The fringe spacing": "p8", "Light of 500 nm meets a grating of 500 lines per mm. The first-order angle is": "p8", "Two coherent sources are in phase. Where the path difference is 2.5λ there is": "p8", "A current of 2.0 A flows for 30 s. The charge is": "p9", "A wire has resistance 6.0 Ω. A wire of the same metal with half the length and half the diameter has resistance": "p9", "12 V is across an 8.0 Ω resistor. The power is": "p9", "6.0 Ω and 3.0 Ω in parallel give": "p10", "A cell of e.m.f. 6.0 V and internal resistance 0.50 Ω supplies a 2.5 Ω resistor. The terminal p.d. is": "p10", "2.0 kΩ and 4.0 kΩ are in series across 9.0 V. The p.d. across 4.0 kΩ is": "p10", "Uranium (A = 238, Z = 92) emits an α-particle. The new nucleus has": "p11", "The quarks in a neutron are": "p11", "β⁺ decay emits": "p11"};
+(()=>{
+const RULES={
+ phy2:[[/^Units/,"p1"],[/^A ball/,"p2"],[/^Collision/,"p3"],[/^A uniform beam/,"p4"],[/^Waves/,"p8"],[/^A 12 V/,"p10"],[/^Nuclear/,"p11"]],
+ m1:[[/^Binomial|^Progressions/,"m6"],[/function f|^Transformations/,"m2"],[/^Line and curve|^A circle/,"m3"],[/^A sector/,"m4"],[/^Trigonometry/,"m5"],[/^A curve|^Rates/,"m7"],[/^Integration|^Volume/,"m8"]],
+ p3:[[/^Modulus|^Polynomials|^Binomial/,"m14"],[/^Logarithms/,"m15"],[/^Trigonometry/,"m16"],[/^Implicit/,"m17"],[/ntegration/,"m18"],[/^Numerical/,"m19"],[/^Vectors/,"m20"],[/^Differential/,"m21"],[/^Complex/,"m22"]],
+ cs3:[[/^Floating|^Data types/,"t13"],[/^Communication/,"t14"],[/^Hardware/,"t15"],[/^System|^Translation/,"t16"],[/^Security/,"t17"],[/^Artificial/,"t18"],[/^Recursion/,"t19"],[/^Declarative/,"t20"]],
+ cs4:[[/./,"t21"]],
+ phy4:[[/^Motion/,"p13"],[/^Gravit/,"p14"],[/^Thermal/,"p16"],[/^Thermodynamics/,"p17"],[/^Oscill/,"p18"],[/^Electric/,"p19"],[/^Capacit/,"p20"],[/^Magnetic/,"p21"],[/^Alternating/,"p22"],[/^Quantum/,"p23"],[/^Nuclear/,"p24"],[/^Medical/,"p25"],[/^Astro/,"p26"]],
+ phy5:[[/./,"p27"]],
+ mech:[[/^Resultant|^Equilibrium|^Rough/,"m23"],[/^A particle|^Velocity/,"m24"],[/^Momentum/,"m25"],[/^Connected/,"m26"],[/^Power|^Work/,"m27"]],
+ s1:[[/^The times|^For 12/,"m9"],[/^Permutations/,"m10"],[/^A bag/,"m11"],[/^X takes|^Binomial/,"m12"],[/^Normal/,"m13"]],
+ mock1:[[/^Information/,"t1"],[/^Communication/,"t2"],[/^Hardware/,"t3"],[/^Processor/,"t4"],[/^System/,"t5"],[/^Security/,"t6"],[/^Ethics/,"t7"],[/^Databases/,"t8"]],
+ mock2:[[/^Algorithm|^Trace/,"t9"],[/^Data types|^Abstract|^Text files/,"t10"],[/^Procedures|^Programming/,"t11"],[/^Program design|^Testing/,"t12"]]
+};
+const current={"v-tests":"","v-mock":""};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-x],[data-p],[data-cs]");if(!b)return;if(b.dataset.x)current["v-tests"]=b.dataset.x;else current["v-mock"]="mock"+(b.dataset.p||b.dataset.cs);},true);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const nav=el("div",undefined,"exnav"),toggle=el("button","Questions","extoggle"),grid=el("div",undefined,"exgrid");
+toggle.type="button";nav.append(grid,toggle);grid.hidden=true;nav.hidden=true;document.body.append(nav);
+toggle.onclick=()=>{grid.hidden=!grid.hidden;tick();};
+const unitName=u=>{const h=document.getElementById(u);return h?h.textContent.trim():"Other";};
+function topic(view,part){
+  if(part.querySelector("input[type=radio]")){const q=part.firstElementChild.textContent.replace(/^\s*\d+\.\s*/,"").trim();return MCQ_TOPICS[q]||"";}
+  let n=part.previousElementSibling;while(n&&!/^H[23]$/.test(n.tagName))n=n.previousElementSibling;
+  if(!n)return "";const t=n.textContent.replace(/^Question \d+: /,""),r=(RULES[current[view]]||[]).find(x=>x[0].test(t));return r?r[1]:"";
+}
+function label(part,i){
+  if(part.querySelector("input[type=radio]"))return String(i+1);
+  let n=part.previousElementSibling;while(n&&!/^H[23]$/.test(n.tagName))n=n.previousElementSibling;
+  const q=n?(n.textContent.match(/^Question (\d+)/)||[])[1]:"";const m=part.textContent.match(/\(([a-h])\) /);return (q||i+1)+(m?m[1]:"");
+}
+const answered=p=>!!p.querySelector("input[type=radio]:checked")||[...p.querySelectorAll("textarea")].some(t=>t.value.trim());
+function view(){return ["v-tests","v-mock"].map(id=>document.getElementById(id)).find(v=>v&&!v.hidden);}
+let autoDone=new WeakSet();
+function tick(){
+  const v=view(),parts=v?[...v.querySelectorAll("#x-paper .part, #paper .part")]:[];
+  if(!parts.length||parts[0].offsetParent===null){nav.hidden=true;return;}
+  nav.hidden=false;
+  parts.forEach(p=>{if(p.querySelector(".flag"))return;const b=el("button","Flag for later","flag");b.type="button";b.onclick=()=>{p.classList.toggle("flagged");b.textContent=p.classList.contains("flagged")?"Flagged (tap to remove)":"Flag for later";tick();};p.append(b);});
+  const done=parts.filter(answered).length,flags=parts.filter(p=>p.classList.contains("flagged")).length;
+  toggle.textContent=(grid.hidden?"Questions ":"Close ")+done+"/"+parts.length+(flags?" · "+flags+" flagged":"");
+  if(!grid.hidden){grid.textContent="";parts.forEach((p,i)=>{const b=el("button",label(p,i),(answered(p)?"ans ":"")+(p.classList.contains("flagged")?"flg":""));b.type="button";b.onclick=()=>{grid.hidden=true;p.scrollIntoView({block:"center"});tick();};grid.append(b);});}
+  const marked=!!v.querySelector(".ms, .opt.right");
+  const time=v.querySelector("#x-time, #time");
+  if(time&&!marked){const m=time.textContent.match(/(\d+):(\d\d)/);time.style.color=(m&&+m[1]<5)||/up/.test(time.textContent)?"#b0452f":"";
+    if(/Time is up/.test(time.textContent)&&!autoDone.has(parts[0])){autoDone.add(parts[0]);const c=window.confirm;window.confirm=()=>true;v.querySelector("#x-finish, #finish").click();window.confirm=c;}}
+  if(marked)results(v,parts);
+}
+function results(v,parts){
+  const t={};let got=0,max=0;
+  parts.forEach(p=>{let g,m;if(p.querySelector("input[type=radio]")){m=1;g=p.querySelector(".opt.right input:checked")?1:0;}else{const s=p.querySelector(".m");m=s?+s.textContent.replace(/\D/g,""):0;g=Math.min(m,p.querySelectorAll(".ms input:checked").length);}
+    got+=g;max+=m;const u=topic(v.id,p),a=t[u]||(t[u]=[0,0]);a[0]+=g;a[1]+=m;});
+  let box=parts[0].parentNode.querySelector(".exres");
+  if(!box){box=el("div",undefined,"exres");parts[0].parentNode.prepend(box);setTimeout(()=>box.scrollIntoView(),50);}
+  const sig=JSON.stringify(t);if(box.dataset.sig===sig)return;box.dataset.sig=sig;box.textContent="";
+  box.append(el("h3","Your results: "+got+" / "+max+" ("+Math.round(100*got/max)+"%)"));
+  if(!parts[0].querySelector("input[type=radio]"))box.append(el("p","Written answers score only after you tick the mark points below (or use AI marking). This table updates as you tick."));
+  const tb=el("table"),head=el("tr");["Topic","Marks","What to do"].forEach(x=>head.append(el("th",x)));tb.append(head);
+  Object.entries(t).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).forEach(([u,[g,m]])=>{const r=el("tr");r.append(el("td",u?unitName(u):"Other"),el("td",g+" / "+m));const c=el("td");
+    if(g/m<0.7&&u){const a=el("a","Revise this");a.href="#"+u;c.append(a);}else c.textContent=g/m<0.7?"Revise":"Good";r.append(c);tb.append(r);});
+  box.append(tb);
+  const s=el("button","Save to My progress","donebtn");s.type="button";
+  s.onclick=()=>{try{const K="markorbit-progress-v1",d=Object.assign({done:{},recent:[],quiz:{},days:[]},JSON.parse(localStorage.getItem(K)||"{}"));Object.entries(t).forEach(([u,a])=>{if(u)d.quiz[u+":mock-"+current[v.id]]=a;});localStorage.setItem(K,JSON.stringify(d));s.textContent="Saved";}catch(e){s.textContent="Could not save in this browser";}};
+  box.append(s);
+  if(current[v.id]&&!box.dataset.n)box.append(el("p","Finished ticking? Press Save so weak topics show in My progress."));
+}
+setInterval(tick,1000);addEventListener("hashchange",()=>{grid.hidden=true;setTimeout(tick,100);});
+})();
+</script>
+<script>
+(()=>{
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+function box(uid,title,tip){const h=document.getElementById(uid);if(!h)return null;const sec=h.closest("section.ch"),b=el("div",undefined,"sim viz");b.append(el("b",title,"st"),el("p",tip,"tip"));const q=sec.querySelector(".quiz");q?q.before(b):sec.append(b);return b;}
+const row=(b,...k)=>{const r=el("div",undefined,"vrow");r.append(...k);b.append(r);return r;};
+const btn=(t,fn)=>{const x=el("button",t);x.type="button";x.onclick=fn;return x;};
+const inp=(label,val)=>{const l=el("label",label+" "),i=el("input");i.type="text";i.value=val;i.size=Math.max(6,String(val).length);l.append(i);return [l,i];};
+const nums=s=>s.split(/[ ,]+/).filter(Boolean).map(Number).filter(Number.isFinite).slice(0,10);
+
+/* step-through player for arrays */
+function algo(uid,title,tip,start,make,target){
+  const b=box(uid,title,tip);if(!b)return;
+  const [l,i]=inp("Numbers:",start),[tl,ti]=inp("Find:",target===undefined?"":target);
+  const cells=el("div",undefined,"cells"),say=el("div",undefined,"rd");let steps=[],k=0,timer=null;
+  const stop=()=>{clearInterval(timer);timer=null;play.textContent="Play";};
+  function draw(){const s=steps[k];cells.textContent="";s.a.forEach((v,n)=>{const c=el("span",String(v));if(s.hi.includes(n))c.className="hi";else if((s.off||[]).includes(n))c.className="off";cells.append(c);});say.textContent="Step "+(k+1)+" of "+steps.length+": "+s.t;}
+  function load(){stop();const a=nums(i.value);steps=a.length?make(a,Number(ti.value)):[{a:[],hi:[],t:"Type some numbers separated by spaces."}];k=0;draw();}
+  const next=()=>{if(k<steps.length-1){k++;draw();}else stop();};
+  const play=btn("Play",()=>{if(timer){stop();return;}if(k===steps.length-1){k=0;draw();}play.textContent="Pause";timer=setInterval(next,900);});
+  row(b,l,...(target===undefined?[]:[tl]),btn("Start again",load));b.append(cells,say);
+  row(b,btn("Back",()=>{stop();if(k){k--;draw();}}),btn("Next step",()=>{stop();next();}),play);load();
+}
+algo("t10","See a linear search","Each item is checked in turn until the value is found.","27 4 51 8 33 19",(a,x)=>{const s=[{a,hi:[],t:"Search for "+x+" from the left."}];for(let i=0;i<a.length;i++){const hit=a[i]===x;s.push({a,hi:[i],t:"Is "+a[i]+" = "+x+"? "+(hit?"Yes. Found at position "+i+".":"No, move on.")});if(hit)return s;}s.push({a,hi:[],t:x+" is not in the array."});return s;},8);
+algo("t10","See a bubble sort","Neighbours are compared and swapped. After each pass the largest value is at the end.","5 9 2 7 1",a0=>{const a=[...a0],s=[{a:[...a],hi:[],t:"Start."}];for(let end=a.length-1;end>0;end--){let sw=false;for(let i=0;i<end;i++){const p=a[i],q=a[i+1];if(p>q){a[i]=q;a[i+1]=p;sw=true;}s.push({a:[...a],hi:[i,i+1],t:p>q?p+" > "+q+", so swap them.":p+" and "+q+" are in order, no swap."});}if(!sw){s.push({a:[...a],hi:[],t:"A whole pass with no swaps, so the array is sorted."});return s;}}s.push({a:[...a],hi:[],t:"Sorted."});return s;});
+algo("t19","See a binary search","The numbers are sorted first. Half of what is left is thrown away each time.","3 8 12 19 27 33 41 56",(a0,x)=>{const a=[...a0].sort((p,q)=>p-q),s=[{a,hi:[],t:"The array is sorted. Search for "+x+"."}];let lo=0,hi=a.length-1;const off=()=>a.map((_,i)=>i).filter(i=>i<lo||i>hi);while(lo<=hi){const m=Math.floor((lo+hi)/2);if(a[m]===x){s.push({a,hi:[m],off:off(),t:"Middle is "+a[m]+". Found at position "+m+"."});return s;}const right=a[m]<x;s.push({a,hi:[m],off:off(),t:"Middle is "+a[m]+". "+x+" is "+(right?"bigger, so search the right half.":"smaller, so search the left half.")});right?lo=m+1:hi=m-1;}s.push({a,hi:[],off:off(),t:"Nothing left to search: "+x+" is not there."});return s;},33);
+algo("t19","See an insertion sort","Each value is moved left into its place among the sorted ones.","7 3 9 1 5",a0=>{const a=[...a0],s=[{a:[...a],hi:[],t:"The first item counts as sorted."}];for(let i=1;i<a.length;i++){const v=a[i];let j=i-1;s.push({a:[...a],hi:[i],t:"Take "+v+"."});while(j>=0&&a[j]>v){a[j+1]=a[j];a[j]=v;s.push({a:[...a],hi:[j],t:"The item on the left is bigger, so "+v+" moves left."});j--;}s.push({a:[...a],hi:[j+1],t:v+" is now in place."});}s.push({a:[...a],hi:[],t:"Sorted."});return s;});
+
+function pile(uid){const b=box(uid,"Try a stack and a queue","Add the same items to both and see which comes out first.");if(!b)return;
+  let st=[],qu=[],n=0;const s=el("div",undefined,"cells"),q=el("div",undefined,"cells"),say=el("div",undefined,"rd");
+  function draw(m){s.textContent="";q.textContent="";st.forEach((v,i)=>s.append(el("span",v,i===st.length-1?"hi":"")));qu.forEach((v,i)=>q.append(el("span",v,i===0?"hi":"")));say.textContent=m;}
+  row(b,btn("Add item",()=>{if(st.length>=8||qu.length>=8){draw("Full: this one holds 8 items.");return;}const v=String.fromCharCode(65+n++%26);st.push(v);qu.push(v);draw(v+" pushed onto the stack and added to the queue.");}),
+    btn("Pop (stack)",()=>draw(st.length?st.pop()+" popped: last in, first out.":"The stack is empty.")),btn("Dequeue",()=>draw(qu.length?qu.shift()+" removed: first in, first out.":"The queue is empty.")));
+  b.append(el("p","Stack (top on the right)"),s,el("p","Queue (front on the left)"),q,say);draw("Press Add item.");}
+pile("t10");
+
+(()=>{const b=box("t4","Step through the fetch-execute cycle","The instruction at address 100 is LDD 200. Address 200 holds 45.");if(!b)return;
+  const S=[["Start. PC holds 100.",{PC:100}],["MAR ← [PC]: the address is copied to the MAR.",{PC:100,MAR:100}],["PC ← [PC] + 1.",{PC:101,MAR:100}],["MDR ← [[MAR]]: the instruction is fetched from memory.",{PC:101,MAR:100,MDR:"LDD 200"}],["CIR ← [MDR].",{PC:101,MAR:100,MDR:"LDD 200",CIR:"LDD 200"}],["Decode: the control unit reads the opcode LDD. The address 200 goes to the MAR.",{PC:101,MAR:200,MDR:"LDD 200",CIR:"LDD 200"}],["Execute: the data at address 200 is read into the MDR.",{PC:101,MAR:200,MDR:45,CIR:"LDD 200"}],["The value is copied into the ACC. The cycle starts again.",{PC:101,MAR:200,MDR:45,CIR:"LDD 200",ACC:45}]];
+  let k=0,prev={};const regs=el("div",undefined,"cells regs"),say=el("div",undefined,"rd");
+  function draw(){const v=S[k][1],old=k?S[k-1][1]:{};regs.textContent="";["PC","MAR","MDR","CIR","ACC"].forEach(r=>{const c=el("span",undefined,v[r]!==old[r]?"hi":"");c.append(el("small",r),el("strong",v[r]===undefined?"-":String(v[r])));regs.append(c);});say.textContent=S[k][0];}
+  b.append(regs,say);row(b,btn("Back",()=>{if(k){k--;draw();}}),btn("Next step",()=>{k=(k+1)%S.length;draw();}));draw();})();
+
+(()=>{const b=box("t1","Converter: type any number","Type in one box. 8-bit values, 0 to 255. Negative numbers (−128 to −1) are shown in two’s complement.");if(!b)return;
+  const d=inp("Denary",156),bi=inp("Binary","10011100"),hx=inp("Hex","9C"),say=el("div",undefined,"rd");
+  function set(n,from){if(!Number.isInteger(n)||n<-128||n>255){say.textContent="Enter a value that fits in 8 bits.";return;}const u=n&255,s=u.toString(2).padStart(8,"0");
+    if(from!==d)d[1].value=String(n);if(from!==bi)bi[1].value=s;if(from!==hx)hx[1].value=u.toString(16).toUpperCase().padStart(2,"0");
+    const w=n<0?[-128,64,32,16,8,4,2,1]:[128,64,32,16,8,4,2,1],on=w.filter((_,i)=>s[i]==="1");say.textContent=n+" = "+(on.join(" + ").replace(/\+ -/g,"- ")||"0")+"   ·   BCD "+(n>=0?String(n).split("").map(c=>(+c).toString(2).padStart(4,"0")).join(" "):"(positive numbers only)");}
+  d[1].oninput=()=>set(/^-?\d+$/.test(d[1].value)?Number(d[1].value):NaN,d);bi[1].oninput=()=>set(/^[01]{1,8}$/.test(bi[1].value)?parseInt(bi[1].value,2):NaN,bi);hx[1].oninput=()=>set(/^[0-9a-f]{1,2}$/i.test(hx[1].value)?parseInt(hx[1].value,16):NaN,hx);
+  row(b,d[0],bi[0],hx[0]);b.append(say);set(156);})();
+
+(()=>{const b=box("p10","Build the circuit: switches and resistors","12 V supply with no internal resistance. R1 is 4 Ω in the main loop. R2 (6 Ω) and R3 (12 Ω) are in parallel, each with its own switch.");if(!b)return;
+  let s2=true,s3=true;const pic=el("div"),say=el("div",undefined,"rd");
+  const L=(a,c,d,e)=>`<line x1="${a}" y1="${c}" x2="${d}" y2="${e}" stroke="#444" stroke-width="3"/>`,T=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="13" fill="#222">${t}</text>`,R=(x,y,t,on)=>`<rect x="${x}" y="${y-11}" width="70" height="22" fill="${on?"#ffd66b":"#fff"}" stroke="#444" stroke-width="2"/>`+T(x+35,y+4,t);
+  const sw=(x,y,on)=>`<circle cx="${x}" cy="${y}" r="4" fill="#444"/><circle cx="${x+34}" cy="${y}" r="4" fill="#444"/>`+L(x,y,x+(on?34:28),y-(on?0:20));
+  function draw(){const g=(s2?1/6:0)+(s3?1/12:0),Rp=g?1/g:Infinity,I=g?12/(4+Rp):0,Vp=g?I*Rp:12,f=x=>x.toFixed(2);
+    pic.innerHTML=`<svg viewBox="0 0 400 230">${L(30,30,30,95)}${L(16,95,44,95)}${L(23,110,37,110)}${L(30,110,30,190)}${T(58,108,"12 V")}${L(30,30,80,30)}${R(80,30,"R1 4 Ω",I>0)}${L(150,30,370,30)}${L(30,190,370,190)}${L(200,81,200,94)}${L(200,116,200,190)}${L(370,81,370,94)}${L(370,116,370,190)}<g transform="translate(200 47) rotate(90)">${sw(0,0,s2)}</g><g transform="translate(370 47) rotate(90)">${sw(0,0,s3)}</g>${L(200,30,200,47)}${L(370,30,370,47)}<rect x="165" y="94" width="70" height="22" fill="${s2?"#ffd66b":"#fff"}" stroke="#444" stroke-width="2"/>${T(200,110,"R2 6 Ω")}<rect x="335" y="94" width="70" height="22" fill="${s3?"#ffd66b":"#fff"}" stroke="#444" stroke-width="2"/>${T(368,110,"R3 12 Ω")}</svg>`;
+    const svg=pic.firstChild;svg.setAttribute("viewBox","0 0 420 210");
+    say.textContent="Total resistance: "+(g?f(4+Rp)+" Ω":"infinite (open circuit)")+". Current from supply: "+f(I)+" A. Across R1: "+f(I*4)+" V. Across the parallel part: "+f(g?Vp:12)+" V. Current in R2: "+f(s2?Vp/6:0)+" A, in R3: "+f(s3?Vp/12:0)+" A.";}
+  b.append(pic);row(b,btn("Switch R2",()=>{s2=!s2;draw();}),btn("Switch R3",()=>{s3=!s3;draw();}));b.append(say);draw();})();
+
+(()=>{const b=box("p3","Push a block: watch the forces","A 5.0 kg block. Friction can be at most 20 N. Choose a push and press Run.");if(!b)return;
+  const [l,i]=inp("Push (N):",35),track=el("div",undefined,"track2"),blk=el("div","5 kg","blk"),say=el("div",undefined,"rd");track.append(blk);let raf=0;
+  function run(){cancelAnimationFrame(raf);blk.style.left="0px";const F=Number(i.value);if(!(F>=0&&F<=200)){say.textContent="Use a push from 0 to 200 N.";return;}const fr=Math.min(F,20),net=F-fr,a=net/5;
+    say.textContent="Push "+F+" N forwards, friction "+fr+" N backwards. Resultant "+net+" N, so a = F ÷ m = "+a.toFixed(1)+" m s⁻²."+(net?"":" Balanced forces: the block stays at rest.");
+    if(!net)return;let t0=null;const step=t=>{t0=t0===null?t:t0;const s=(t-t0)/1000,max=track.clientWidth-blk.offsetWidth,x=Math.min(max,0.5*a*s*s*40);blk.style.left=x+"px";if(x<max&&track.clientWidth)raf=requestAnimationFrame(step);};raf=requestAnimationFrame(step);}
+  row(b,l,btn("Run",run));b.append(track,say);})();
+})();
+</script>
+<script>
+(()=>{
+const SUB={t:"Computer Science",m:"Maths",p:"Physics"};
+function paper(id){const k=id[0],n=+id.slice(1);
+  if(k==="t")return n<=8?"Paper 1":n<=12?"Paper 2":n<=20?"Paper 3":"Paper 4";
+  if(k==="m")return n<=8?"Paper 1":n<=13?"Paper 5 (S1)":n<=22?"Paper 3":"Paper 4 (M1)";
+  return n<=11?"Papers 1 and 2":n===12?"Paper 3":n<=26?"Paper 4":"Paper 5";}
+const norm=s=>s.toLowerCase().replace(/[’']/g,"").replace(/\s+/g," ").trim();
+const index=[],units=[];
+document.querySelectorAll("section.ch").forEach(sec=>{
+  const h2=sec.querySelector("h2[id]");if(!h2||!/^[tmp]\d+$/.test(h2.id))return;
+  const u={id:h2.id,name:h2.textContent.trim()};units.push(u);
+  let cur={u,head:u.name,el:h2,text:""};index.push(cur);
+  const walk=node=>{for(const c of node.children){
+    if(c===h2||c.matches(".quiz,.donebtn,.report,script,style"))continue;
+    if(/^H[34]$/.test(c.tagName)){cur={u,head:c.textContent.trim(),el:c,text:""};index.push(cur);}
+    else if(c.querySelector("h3,h4"))walk(c);else cur.text+=" "+c.textContent;}};
+  walk(sec);
+});
+index.forEach(x=>{x.h=norm(x.head);x.n=norm(x.u.name);x.b=norm(x.text);});
+const $=id=>document.getElementById(id);
+const box=$("sbox"),fs=$("fsub"),fp=$("fpap"),ft=$("ftop"),out=$("sresults");
+if(!box)return;
+function fill(sel,all,items){const old=sel.value;sel.textContent="";sel.append(new Option(all,""));items.forEach(([v,l])=>sel.append(new Option(l,v)));if(items.some(i=>i[0]===old))sel.value=old;}
+fill(fs,"All subjects",Object.entries(SUB));
+function filters(){
+  const a=units.filter(u=>!fs.value||u.id[0]===fs.value);
+  fill(fp,"All papers",[...new Set(a.map(u=>paper(u.id)))].sort().map(x=>[x,x]));
+  fill(ft,"All topics",a.filter(u=>!fp.value||paper(u.id)===fp.value).map(u=>[u.id,SUB[u.id[0]]+": "+u.name]));
+}
+function snippet(x,words){const raw=x.text.replace(/\s+/g," ").trim(),low=raw.toLowerCase();let i=-1;for(const w of words){i=low.indexOf(w);if(i>=0)break;}const a=Math.max(0,i-50);return (a?"…":"")+raw.slice(a,a+170)+(raw.length>a+170?"…":"");}
+function run(){
+  filters();out.textContent="";
+  const q=norm(box.value),words=q.split(" ").filter(Boolean);
+  const say=t=>{const p=document.createElement("p");p.textContent=t;out.append(p);};
+  if(!words.length&&!ft.value){say("Type something to search, for example: two’s complement, binary search, Kirchhoff.");return;}
+  const hits=[];
+  index.forEach(x=>{
+    if(fs.value&&x.u.id[0]!==fs.value)return;if(fp.value&&paper(x.u.id)!==fp.value)return;if(ft.value&&x.u.id!==ft.value)return;
+    const all=x.h+" "+x.n+" "+x.b;if(!words.every(w=>all.includes(w)))return;
+    let score=0;if(q){if(x.n.includes(q))score+=x.el.tagName==="H2"?200:5;if(x.h.includes(q))score+=100;score+=Math.min(30,x.b.split(q).length-1)*3;words.forEach(w=>{if(x.h.includes(w))score+=10;});}
+    hits.push([score,x]);
+  });
+  hits.sort((a,b)=>b[0]-a[0]);
+  say(hits.length?hits.length+(hits.length===1?" result":" results")+(hits.length>30?", showing the best 30":""):"Nothing found. Try fewer words or remove a filter.");
+  hits.slice(0,30).forEach(([,x])=>{
+    const b=document.createElement("button");b.type="button";b.className="hit";
+    const add=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;b.append(e);};
+    add("small",SUB[x.u.id[0]]+" · "+paper(x.u.id)+" · "+x.u.name);add("b",x.head);add("span",snippet(x,words));
+    b.onclick=()=>{location.hash=x.u.id;setTimeout(()=>{if(x.el.tagName!=="H2"){x.el.scrollIntoView();x.el.classList.add("found");setTimeout(()=>x.el.classList.remove("found"),2500);}},150);};
+    out.append(b);
+  });
+}
+let t;box.addEventListener("input",()=>{if(location.hash!=="#search")location.hash="search";clearTimeout(t);t=setTimeout(run,150);});
+box.addEventListener("focus",()=>{if(location.hash!=="#search"&&box.value)location.hash="search";});
+box.addEventListener("keydown",e=>{if(e.key==="Enter"){location.hash="search";run();box.blur();}});
+$("sbtn").onclick=()=>{location.hash="search";run();};
+[fs,fp,ft].forEach(s=>s.onchange=run);run();
+})();
+</script>
+<script>
+(()=>{
+/* Paste a Google Form link here to receive reports from people without a GitHub account */
+const REPORT_FORM="";
+const ISSUES="https://github.com/markorbit-study/markorbit-study.github.io/issues/new";
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const ext=(href,text)=>{const a=el("a",text);a.href=href;a.target="_blank";a.rel="noopener";return a;};
+const report=topic=>REPORT_FORM||ISSUES+"?title="+encodeURIComponent("Correction: "+topic)+"&body="+encodeURIComponent("Topic: "+topic+"\nWhat is wrong:\n\nWhat it should say (and where that comes from):\n");
+const units=[...document.querySelectorAll("section.ch")].map(s=>[s,s.querySelector("h2[id]")]).filter(([,h])=>h&&/^[tmp]\d+$/.test(h.id));
+units.forEach(([sec,h])=>{const p=el("p",undefined,"report"),a=el("a","About and accuracy");a.href="#trust";p.append(ext(report(h.textContent.trim()),"Report a mistake in this topic"),document.createTextNode(" · "),a);sec.append(p);});
+document.querySelectorAll(".q4").forEach(q=>{const b=q.querySelector(":scope > p > b");if(b&&/mark question|^Task/.test(b.textContent))q.prepend(el("span","Original practice question, not from a past paper","orig"));});
+
+const box=document.getElementById("checklist");if(!box)return;
+const name=id=>document.getElementById(id).textContent.trim().replace(/^\d+\.\s*/,"");
+const range=(k,a,b)=>Array.from({length:b-a+1},(_,i)=>k+(a+i));
+[["Computer Science 9618","Notes follow the 2027–2029 syllabus","https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-computer-science-9618/",[["AS: Paper 1",range("t",1,8)],["AS: Paper 2",range("t",9,12)],["A Level: Paper 3",range("t",13,20)],["A Level: Paper 4",["t21"]]],""],
+ ["Mathematics 9709","Notes follow the 2026–2027 syllabus","https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/",[["Paper 1: Pure 1",range("m",1,8)],["Paper 5: Statistics 1",range("m",9,13)],["Paper 3: Pure 3",range("m",14,22)],["Paper 4: Mechanics",range("m",23,27)]],"Not covered: Paper 2 (Pure 2) and Paper 6 (Statistics 2)."],
+ ["Physics 9702","Notes follow the 2025–2027 syllabus","https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-physics-9702/",[["AS: Papers 1 and 2",range("p",1,11)],["Paper 3: Practical",["p12"]],["A Level: Paper 4",range("p",13,26)],["Paper 5",["p27"]]],""]
+].forEach(([subject,note,url,groups,missing])=>{
+  const d=el("details");d.append(el("summary",subject));
+  const p=el("p",note+". ");p.append(ext(url,"Official Cambridge syllabus page"));d.append(p);
+  groups.forEach(([g,ids])=>{d.append(el("h4",g));const u=el("ul");ids.filter(i=>document.getElementById(i)).forEach(i=>{const li=el("li"),a=el("a",name(i));a.href="#"+i;li.append(el("span","✓ "),a);u.append(li);});d.append(u);});
+  if(missing)d.append(el("p",missing));box.append(d);
+});
+const g=document.getElementById("generalreport");if(g){g.href=report("General");g.target="_blank";g.rel="noopener";}
 })();
 </script>
 </body></html>
